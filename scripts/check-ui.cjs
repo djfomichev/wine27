@@ -7,7 +7,14 @@ Object.assign(ctx,{document:{querySelector:el,querySelectorAll:()=>[],addEventLi
 ctx.window.addEventListener=()=>{};ctx.window.scrollTo=()=>{};
 vm.runInContext(fs.readFileSync('master-app.js','utf8'),ctx);
 const run=s=>vm.runInContext(s,ctx),api=ctx.window.WINE27_MASTER;
-assert.equal(api.source.events.length,1283);assert.equal(api.source.year_events.length,59);assert.equal(api.allEvents.length,1298);assert.equal(api.allYears.length,74);
+assert.equal(api.source.events.length,1283);assert.equal(api.source.year_events.length,59);assert.equal(api.allEvents.length,1283);assert.equal(api.allYears.length,59);
+assert.equal(api.expert.events.length,15,'Expert source must remain recoverable');
+assert(!api.allEvents.some(e=>e.supplemental));assert(!api.allYears.some(e=>e.supplemental));
+assert(!el('#filters').innerHTML.includes('data-filter="expert"'));assert(!el('#filterChoices').innerHTML.includes('data-filter="expert"'));
+run("state.filters=['expert','music'];renderFilters()");assert.equal(run('state.filters.join()'),'music');run('state.filters=[]');
+const beforeDetails=el('#detailContent').innerHTML;
+for(const e of api.expert.events){run(`openEvent(${JSON.stringify(e.id)});openYear(${JSON.stringify(e.id)})`);assert.equal(el('#detailContent').innerHTML,beforeDetails);ctx.hiddenTitle=e.title;run('state.query=hiddenTitle');assert.equal(api.allEvents.filter(api.matches).length,0);}
+run("state.query=''");
 assert(!api.allEvents.some(e=>e.title.includes('Шум')));assert.equal(api.allEvents.filter(e=>e.kind==='cabaret').length,54);
 const replacements=api.source.events.filter(e=>e.id.startsWith('artist-closeup-'));
 const seasons=api.source.year_events.filter(e=>e.id.startsWith('artist-closeup-'));
@@ -42,4 +49,12 @@ assert.equal(days,365);for(const e of api.source.events)assert.equal(appearances
 const html=fs.readFileSync('index.html','utf8'),gate=fs.readFileSync('work/index.html','utf8');
 for(const href of [...html.matchAll(/(?:href|src)="(calendar\/[^"]+)"/g),...gate.matchAll(/data-ui-(?:runtime|css)="\/(calendar\/[^"]+)"/g)])assert(fs.existsSync(href[1]),href[1]);
 assert.equal(JSON.parse(fs.readFileSync('site-version.json')).version,JSON.parse(fs.readFileSync('work/site-version.json')).version);
-console.log('PASS: 1283 daily events, 59 year entries, 15 experts; all 365 days; Shum removed; 4 approved seasonal concerts + 4 linked podcasts with unconfirmed artist examples; 54 wine-cabaret shows preserved; 20 branded cards; 5 units; unit unions and brand intersection; matching assets and edition versions.');
+// Re-enable only the visibility switch in an isolated run: all 15 entries return.
+const runtime=fs.readFileSync('master-app.js','utf8');
+assert(runtime.includes('"expertProgrammeVisible":false'));
+const restored={...ctx,window:JSON.parse(JSON.stringify({CALENDAR_DATA:api.source,EXPERT_DATA:api.expert,PLANNING_DATA:ctx.window.PLANNING_DATA}))};
+restored.window.addEventListener=()=>{};restored.window.scrollTo=()=>{};vm.createContext(restored);
+vm.runInContext(runtime.replace('"expertProgrammeVisible":false','"expertProgrammeVisible":true'),restored);
+assert.equal(restored.window.WINE27_MASTER.allEvents.length,1298);assert.equal(restored.window.WINE27_MASTER.allYears.length,74);
+assert.equal(restored.window.WINE27_MASTER.allEvents.filter(e=>e.supplemental).length,15);
+console.log('PASS: 1283 daily events, 59 year entries, 15 expert entries hidden and recoverable by one switch; all 365 days; Shum removed; 4 approved seasonal concerts + 4 linked podcasts with unconfirmed artist examples; 54 wine-cabaret shows preserved; 20 branded cards; 5 units; unit unions and brand intersection; matching assets and edition versions.');

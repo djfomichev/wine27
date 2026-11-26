@@ -210,11 +210,15 @@ body.master-calendar{color:#111;background:#fff;margin:0;font-family:'Hauss', 'A
 .filter-section{flex-shrink:0}
 .master-calendar .filter-section .filter-chip{justify-content:flex-start;min-height:52px;padding:12px 14px;font-size:17px}
 .master-calendar .filter-section-brand .filter-chip{justify-content:center}
+@media(min-width:1380px){
+ .filter-primary.without-experts{grid-template-columns:.7fr 1.75fr 1.18fr .74fr 1.05fr 1.35fr 1.18fr .8fr 1.12fr}
+}
 @media(min-width:701px) and (max-width:1379px){
  .master-calendar .mast{grid-template-columns:minmax(280px,1fr) auto;gap:16px 24px}
  .master-calendar .calendar-period{grid-column:2;grid-row:1}
  .master-calendar .search{grid-column:1/-1;grid-row:2;max-width:none}
  .filter-primary{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .filter-primary.without-experts>.all-filter{grid-column:span 2}
  .master-calendar .unit-filters{grid-template-columns:104px minmax(0,1fr) 70px;padding:12px;gap:10px}
  .master-calendar .unit-filters .filter-chip{font-size:17px;padding:10px}
 }

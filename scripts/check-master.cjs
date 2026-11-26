@@ -26,9 +26,9 @@ vm.runInContext(fs.readFileSync('master-app.js','utf8'),ctx);
 assert.deepEqual(D.display_periods['exhibition-feb'],{start:'2027-02-05',end:'2027-03-31',opening:'2027-02-05'});
 assert.deepEqual(D.display_periods['exhibition-nov'],{start:'2027-11-12',end:'2027-12-19',opening:'2027-11-12'});
 vm.runInContext("openYear('exhibition-feb')",ctx);assert(el('#detailContent').innerHTML.includes('31 марта'));
-vm.runInContext("setView('month',1)",ctx);assert(el('#dailyAgenda').innerHTML.includes('5 февраля — 31 марта'));assert(el('#dailyAgenda').innerHTML.includes('tone-major'));assert(el('#dailyAgenda').innerHTML.includes('tone-expert'));
+vm.runInContext("setView('month',1)",ctx);assert(el('#dailyAgenda').innerHTML.includes('5 февраля — 31 марта'));assert(el('#dailyAgenda').innerHTML.includes('tone-major'));assert.equal(el('#dailyAgenda').innerHTML.includes('tone-expert'),decisions.expertProgrammeVisible!==false);
 vm.runInContext("setView('month',4)",ctx);assert(el('#dailyAgenda').innerHTML.includes('tone-brand'));assert(el('#dailyAgenda').innerHTML.includes('tone-regular'));
-const api=ctx.window.WINE27_MASTER;assert.equal(api.allEvents.length,1298);assert.equal(api.allYears.length,74);
+const api=ctx.window.WINE27_MASTER;assert.equal(api.allEvents.length,1283+(decisions.expertProgrammeVisible!==false?15:0));assert.equal(api.allYears.length,59+(decisions.expertProgrammeVisible!==false?15:0));
 let days=0,rendered=new Set(),appearances=new Map();
 for(let m=0;m<12;m++){
  vm.runInContext(`setView('month',${m})`,ctx);const html=el('#dailyAgenda').innerHTML;
@@ -41,15 +41,15 @@ for(const section of el('#dailyAgenda').innerHTML.split('<section class="agenda-
  const date=section.match(/data-date="([^"]+)"/)[1];
  if(date<='2027-01-10'){assert(section.includes('Новогодняя программа'));assert(!section.includes('Отдельных событий нет'));}
 }
-assert.equal(days,365);assert.equal(rendered.size,1298);for(const e of source.events)assert.equal(appearances.get(e.id),1,e.id+" must appear only on its start date");
+assert.equal(days,365);assert.equal(rendered.size,api.allEvents.length);for(const e of source.events)assert.equal(appearances.get(e.id),1,e.id+" must appear only on its start date");
 for(const e of source.events){
  if(['sunset','after_bell'].includes(e.time_anchor))assert.equal(api.timeLabel(e),e.display_time);
  if(e.end_anchor==='sunset')assert(api.timeLabel(e,true).endsWith('до заката'));
  if(e.ends_next_day){const next=new Date(e.date+'T12:00:00Z');next.setUTCDate(next.getUTCDate()+1);assert(!api.eventsOn(next.toISOString().slice(0,10)).some(x=>x.id===e.id));}
 }
-vm.runInContext("state.query='';state.filters=[];setView('load')",ctx);const years=[...el('#loadView').innerHTML.matchAll(/data-year-event="(.*?)"/g)].map(x=>x[1]);assert.equal(new Set(years).size,74);for(const y of source.year_events)assert(years.includes(y.id));
-vm.runInContext("state.filters=['wine','expert']",ctx);const union=api.allEvents.filter(api.matches);assert(union.some(e=>e.supplemental));assert(union.some(e=>e.categories.includes('wine')));assert.equal(new Set(union.map(e=>e.id)).size,union.length);
-vm.runInContext("state.filters=['expert']",ctx);assert(api.allEvents.filter(api.matches).some(e=>e.year_event_ids?.includes('award')));
+vm.runInContext("state.query='';state.filters=[];setView('load')",ctx);const years=[...el('#loadView').innerHTML.matchAll(/data-year-event="(.*?)"/g)].map(x=>x[1]);assert.equal(new Set(years).size,api.allYears.length);for(const y of source.year_events)assert(years.includes(y.id));
+vm.runInContext("state.filters=['wine','music']",ctx);const union=api.allEvents.filter(api.matches);assert.equal(api.allEvents.some(e=>e.supplemental),decisions.expertProgrammeVisible!==false);assert(union.some(e=>e.categories.includes('wine')));assert.equal(new Set(union.map(e=>e.id)).size,union.length);
+vm.runInContext("state.filters=['expert'];renderFilters()",ctx);assert.equal(el('#filters').innerHTML.includes('data-filter=\"expert\"'),decisions.expertProgrammeVisible!==false);assert(api.allYears.some(e=>e.id==='award'));assert(api.allYears.some(e=>e.id==='wineforum'));
 vm.runInContext("state.filters=[];state.query='Беговой клуб';setView('load')",ctx);assert(el('#loadView').innerHTML.includes('Беговой клуб'));
 vm.runInContext("state.query='несуществующеесобытиеxyz';render()",ctx);assert(el('#loadView').innerHTML.includes('Ничего не найдено'));
 const cinema=source.events.find(e=>e.phases);vm.runInContext(`openEvent(${JSON.stringify(cinema.id)})`,ctx);assert.equal((el('#detailContent').innerHTML.match(/<li>/g)||[]).length,cinema.phases.length);for(const b of cinema.phases)assert(el('#detailContent').innerHTML.includes(b.start_time));
