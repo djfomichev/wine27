@@ -277,3 +277,23 @@ body.master-calendar{color:#111;background:#fff;margin:0;font-family:'Hauss', 'A
 
 .filter-check{width:14px;height:14px;flex:0 0 14px;display:block}
 .year-date,.agenda-time,.day-heading,.month-number{font-variant-numeric:tabular-nums}
+
+/* Programme semantics: gold brands; subjects and provisional Expo windows. */
+.master-calendar .tone-art{--programme-bg:#fff0f0;--programme-edge:#e9a6a6;--programme-text:#661a1a}
+.master-calendar .tone-gastro{--programme-bg:#fff8ef;--programme-edge:#d79c50;--programme-text:#5a3200}
+.master-calendar .tone-wine{--programme-bg:#f8ebef;--programme-edge:#b96b82;--programme-text:#652d3e}
+.master-calendar .tone-city{--programme-bg:#eaf5ee;--programme-edge:#69aa86;--programme-text:#194b36}
+.master-calendar .tone-partner{--programme-bg:#f0f1f3;--programme-edge:#818892;--programme-text:#30373e}
+.master-calendar .tone-business{--programme-bg:#e7edff;--programme-edge:#304a9b;--programme-text:#223563}
+.master-calendar :is(.year-event,.agenda-event,.detail-facts):is(.tone-art,.tone-gastro,.tone-wine,.tone-city,.tone-partner,.tone-business){background:var(--programme-bg);border:1px solid color-mix(in srgb,var(--programme-edge),white 45%);border-left:4px solid var(--programme-edge);color:var(--programme-text)}
+.master-calendar :is(.tone-art,.tone-gastro,.tone-wine,.tone-city,.tone-partner,.tone-business) :is(.agenda-time,.agenda-time small,.event-venue,.event-arrow,.year-date,.preliminary){color:var(--programme-text)}
+.business-caption{display:block;width:fit-content;max-width:100%;padding:4px 7px;border:1px solid #bac7f0;border-radius:4px;background:#f1f4ff;color:#263e87;font-size:12px;font-weight:400;line-height:1.35}
+.programme-status{font-size:13px;line-height:1.35;font-weight:400}
+.planning-window{border-style:dashed!important;border-left-style:solid!important}
+.month-planning-windows{margin:0 0 24px;display:grid;gap:12px}
+.master-calendar .month-planning-windows .year-event{padding:18px 20px}
+.master-calendar .filter-business{background:#304a9b}
+.master-calendar [data-filter="business"].selected{background:#304a9b;border-color:#304a9b;color:#fff}
+@media(min-width:1380px){.filter-primary.with-business{grid-template-columns:.7fr 1.75fr 1.18fr .74fr 1.05fr 1.35fr 1.18fr .8fr 1.12fr 1.85fr}}
+@media(min-width:701px) and (max-width:1379px){.filter-primary.with-business>.all-filter{grid-column:auto}}
+@media(max-width:700px){.master-calendar .month-planning-windows .year-event{padding:14px}.business-caption{font-size:12px}.programme-status{font-size:13px}}

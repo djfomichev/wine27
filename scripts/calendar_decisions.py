@@ -23,6 +23,15 @@ def apply_decisions(data):
   seen={e['id'] for e in data[key]}
   data[key]=[copy.deepcopy(additions.get(e['id'],e)) for e in data[key]]
   data[key].extend(copy.deepcopy(e) for id,e in additions.items() if id not in seen)
+ for key,decision in [('events','eventOverrides'),('year_events','yearOverrides')]:
+  for e in data.get(key,[]):e.update(copy.deepcopy(DECISIONS.get(decision,{}).get(e['id'],{})))
+ for e in data.get('events',[]):
+  e['year_event_ids']=[id for id in e.get('year_event_ids',[]) if id not in years]
+  if DECISIONS.get('abstractArtistNames') and 'artist_options' in e:e['artist_options']=[]
+ for e in data.get('year_events',[]):e['event_ids']=[id for id in e['event_ids'] if id not in removed]
+ if 'display_periods' in data:
+  for id in DECISIONS.get('removedDisplayPeriodIds',[]):data['display_periods'].pop(id,None)
+  data['display_periods'].update(copy.deepcopy(DECISIONS.get('displayPeriods',{})))
  return data
 def refresh_runtime(root):
  p=root/'master-app.js';s=p.read_text()
