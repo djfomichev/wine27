@@ -12,6 +12,7 @@ assert.equal(A.allEvents.filter(e=>e.title.includes('Синематика')).len
 for(const id of ['rose','wineforum','award'])assert.equal(A.tone(A.allYears.find(e=>e.id===id)),'brand');
 for(const id of ['cinematica-spring','cinematica-summer'])assert(A.allYears.find(e=>e.id===id).title.includes('приглашённого коллектива'));
 assert(A.allYears.find(e=>e.id==='anchovy').title.includes('Серебряная ставрида'));assert(A.allYears.some(e=>e.id==='design-taste'));assert(!A.allYears.some(e=>e.id==='golitsyn'));
+for(const id of ['cheese','anchovy']){const y=A.allYears.find(e=>e.id===id);assert(y.categories.includes('gastro'));for(const eid of y.event_ids)assert(A.allEvents.find(e=>e.id===eid).categories.includes('gastro'));}
 const cheese=A.allYears.find(e=>e.id==='cheese');assert.equal(cheese.start_date,'2027-04-09');assert.equal(cheese.end_date,'2027-04-11');assert(cheese.description.includes('HURMA'));assert.equal(cheese.date_status,'preliminary');
 const byId=new Map(A.allEvents.map(e=>[e.id,e]));assert.equal(byId.size,A.allEvents.length);for(const y of A.source.year_events)for(const id of y.event_ids)assert(byId.has(id),y.id+': '+id);
 for(const id of cheese.event_ids){const e=byId.get(id);assert(e.date.startsWith('2027-04-'));assert(e.description.includes('HURMA'));}
@@ -27,7 +28,7 @@ let days=0,windows=0;const appearances=new Map();for(let m=0;m<12;m++){run(`setV
 for(const month of A.source.month_metadata)for(const date of month.days){const timed=A.eventsOn(date).filter(e=>e.start_time);for(let i=1;i<timed.length;i++)assert(timed[i-1].start_time<=timed[i].start_time,date+': chronological order');}
 assert.equal(days,365);assert.equal(windows,6);for(const e of A.source.events)assert.equal(appearances.get(e.id),1,e.id);
 const select=f=>{ctx.filters=f;run('state.filters=filters;state.query=""');return A.allEvents.filter(A.matches).map(e=>e.id).sort()};const h=select(['unit:hall']),f=select(['unit:fb']);assert.equal(select(['unit:hall','unit:fb']).join(),[...new Set([...h,...f])].sort().join());assert(select(['business']).length>0);assert(select(['brand','business']).every(id=>A.isBranded(byId.get(id))));
-run("state.filters=['business'];setView('month',2)");assert(el('#dailyAgenda').innerHTML.includes('Деловые события Экспо'));assert.equal(el('#resultNotice').hidden,true);
+run("state.filters=['business'];setView('month',2)");assert(el('#dailyAgenda').innerHTML.includes('Деловые события Экспо'));assert.equal(el('#resultNotice').hidden,true);assert(!el('#dailyAgenda').innerHTML.includes('data-date='),'Filtered business window must not show 31 empty days');run("state.query='Деловые события';setView('load')");assert.equal((el('#loadView').innerHTML.match(/planning-window tone-business/g)||[]).length,6,'Planning windows are searchable');
 for(const n of ['index.html','work/index.html']){const html=fs.readFileSync(n,'utf8');for(const m of html.matchAll(/(?:href|src|data-ui-runtime|data-ui-css)="\/?(calendar\/[^"]+)"/g))assert(fs.existsSync(m[1]));}
 assert.equal(JSON.parse(fs.readFileSync('site-version.json')).version,JSON.parse(fs.readFileSync('work/site-version.json')).version);
 assert.equal(crypto.createHash('sha256').update(fs.readFileSync('work/payload.json')).digest('hex'),'a5b26cf61d73929573319664794b23b08a49e571ccfe4fef032c32e7584bc967');
