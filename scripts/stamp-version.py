@@ -10,9 +10,9 @@ assets=['style.css','expert.css','app.js','load.js','data.js','expert.js','exper
         'favicon.svg','favicon.png','favicon.ico','apple-touch-icon.png',
         'ALS-Hauss-Next-Regular.woff2','ALS-Hauss-Next-Wide-Bold.woff2']
 is_master=json.loads((ROOT/'program-version.json').read_text()).get('schemaVersion')=='wine27-master-2027/v1'
-if is_master:assets+=['master-app.js','master.css']
+if is_master:assets+=['master-app.js','master.css','calendar-bootstrap.js']
 pages=['index.html','work/index.html','private-work/index.html']+([] if is_master else ['presentation/index.html'])
-pattern=r'((?:href|src)="(?:'+ '|'.join(re.escape(a) for a in assets)+r'))(?:\?[^"\s]*)?"'
+pattern=r'((?:href|src)="/?(?:'+ '|'.join(re.escape(a) for a in assets)+r'))(?:\?[^"\s]*)?"'
 normal={}
 manifest=json.loads((ROOT/'presentation/manifest.json').read_text());manifest.pop('releaseId',None)
 for name in pages:

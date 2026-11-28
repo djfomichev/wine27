@@ -18,16 +18,18 @@ bundle=asset('\n'.join(read(n) for n in ['data.js','expert-data.js','planning-da
 runtime=asset('\n'.join(read(n) for n in ['master-app.js','auto-update.js']),'.js')
 css=asset(read('master.css').replace("url('ALS-","url('/ALS-"),'.css')
 public=read('index.html')
-public=re.sub(r'<script src="calendar/[^"<>]+"></script>',f'<script src="{bundle}"></script>',public)
+entry=f'<script src="/calendar-bootstrap.js" data-calendar-entry="public" data-calendar-bundle="{bundle}"></script>'
+public=re.sub(r'<script src="(?:calendar/[^"<>]+|/calendar-bootstrap\.js(?:\?v=[a-f0-9]+)?)"(?: data-calendar-[^<>]+)?></script>',lambda _:entry,public)
 public=re.sub(r'<link rel="stylesheet" href="calendar/[^"<>]+">',f'<link rel="stylesheet" href="{css}">',public)
 work=read('work/index.html')
+work=re.sub(r'<script src="(?:work/lock\.js|/calendar-bootstrap\.js)(?:\?v=[a-f0-9]+)?"(?: data-calendar-[^<>]+)?></script>',lambda _:'<script src="/calendar-bootstrap.js" data-calendar-entry="working" data-calendar-bundle="work/lock.js"></script>',work)
 work=re.sub(r' data-ui-(?:runtime|css|content)="[^"]*"','',work)
 work=work.replace('<body',f'<body data-ui-runtime="/{runtime}" data-ui-css="/{css}" data-ui-content="{revision}"',1)
 def normalized(html):
  html=re.sub(r'<meta name="wine27-version" content="[^"]*">','',html)
  return re.sub(r'\?v=[a-f0-9]+','',html)
 public,work=normalized(public),normalized(work)
-version=hashlib.sha256((public+work+bundle+runtime+css+read('work/lock.js')).encode()).hexdigest()[:16]
+version=hashlib.sha256((public+work+bundle+runtime+css+read('work/lock.js')+read('calendar-bootstrap.js')).encode()).hexdigest()[:16]
 for name,html in [('index.html',public),('work/index.html',work)]:
  html=re.sub(r'((?:href|src)="[^"<>]+\.(?:ico|png|svg|js|css))"',lambda m:m[1]+'"' if 'calendar/' in m[1] else m[1]+'?v='+version+'"',html)
  html=html.replace('</head>',f'<meta name="wine27-version" content="{version}"></head>')
