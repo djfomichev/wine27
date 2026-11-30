@@ -2961,7 +2961,7 @@
     }
   ],
   "expertProgrammeVisible": false,
-  "updatedLabel": "Обновлено 29 ноября",
+  "updatedLabel": "Обновлено 30 ноября",
   "eventOverrides": {
     "w27-checked-0220-0044": {
       "venue": "Экспо",
@@ -4495,5 +4495,6 @@
   "annualExhibitionMonths": [
     4,
     11
-  ]
+  ],
+  "monthThemesVisible": false
 }

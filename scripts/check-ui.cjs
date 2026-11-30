@@ -35,3 +35,5 @@ assert.equal(crypto.createHash('sha256').update(fs.readFileSync('work/payload.js
 console.log('PASS: 1228 dated entries, 56 year events + 13 provisional Expo windows, all 365 days; 34 cabaret shows, 52 Rotunda music slots, 2 Cinematica shows, 18 gold brands; April/November exhibition cycle and selected programme changes; filters/search and unchanged encrypted archive.');
 
 for(const name of ['index.html','work/index.html']){const h=fs.readFileSync(name,'utf8');assert(h.includes('/calendar-bootstrap.js?v='));assert(h.includes('data-calendar-bundle='));}
+
+assert.equal(A.monthThemesVisible,false);assert(A.source.month_metadata.every(m=>typeof m.theme==='string'&&m.theme.length>0));run("setView('load')");assert(!el('#loadView').innerHTML.includes('data-theme='));for(let m=0;m<12;m++){run('setView(\"month\",'+m+')');assert.equal(el('#monthTheme').innerHTML,'');assert.equal(el('#monthTheme').hidden,true);}
