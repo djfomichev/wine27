@@ -37,3 +37,5 @@ console.log('PASS: 1228 dated entries, 56 year events + 13 provisional Expo wind
 for(const name of ['index.html','work/index.html']){const h=fs.readFileSync(name,'utf8');assert(h.includes('/calendar-bootstrap.js?v='));assert(h.includes('data-calendar-bundle='));}
 
 assert.equal(A.monthThemesVisible,false);assert(A.source.month_metadata.every(m=>typeof m.theme==='string'&&m.theme.length>0));run("setView('load')");assert(!el('#loadView').innerHTML.includes('data-theme='));for(let m=0;m<12;m++){run('setView(\"month\",'+m+')');assert.equal(el('#monthTheme').innerHTML,'');assert.equal(el('#monthTheme').hidden,true);}
+
+for(const key of ['terroir','exhibition-summer','exhibition-winter']){const y=A.allYears.find(e=>e.id===key);assert(A.unitsFor(y).includes('museum'));assert(y.description.includes('При участии Музея вина'));for(const id of y.event_ids){const e=A.allEvents.find(x=>x.id===id);assert(A.unitsFor(e).includes('museum'));assert(!e.venue.includes('Музей вина'));}run('openYear('+JSON.stringify(key)+')');assert(el('#detailContent').innerHTML.includes('Участник программы'));}
