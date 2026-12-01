@@ -41,6 +41,12 @@ if(typeof document.createElement==='function'){
   const picker=document.createElement('label');picker.className='month-picker desktop-month-picker';
   picker.innerHTML='<span class="sr-only">Месяц</span><select id="desktopMonth" aria-label="Месяц"></select>';period.append(picker);
  }
+ const search=$('.mast .search');
+ if(search&&!$('#downloadPdf')){
+  const actions=document.createElement('div');actions.className='calendar-search-actions';search.before(actions);actions.append(search);
+  const button=document.createElement('button');button.type='button';button.id='downloadPdf';button.className='download-pdf';button.setAttribute('aria-label','Скачать календарь в формате PDF');button.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m-4-4 4 4 4-4M5 15v5h14v-5"/></svg><span><span class="pdf-label-wide">Скачать </span>PDF</span>';actions.append(button);
+  const status=document.createElement('span');status.id='pdfExportStatus';status.className='sr-only';status.setAttribute('role','status');status.setAttribute('aria-live','polite');actions.append(status);
+ }
 }
 
 const cats={wine:'Вино',music:'Музыка',gastro:'Гастрономия',art:'Искусство',city:'Город',partner:'Партнёры',expert:'Экспертная программа',business:'Деловая программа'};
@@ -143,6 +149,40 @@ function render(){
  $('#loadView').hidden=state.view!=='load';$('#monthView').hidden=state.view!=='month';$('#planView').hidden=state.view!=='plan'||!WORKING;$('#resultNotice').hidden=true;$('#clearSearch').hidden=!state.query;
  document.querySelectorAll('[data-view]').forEach(b=>{const on=b.dataset.view===state.view;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on);});
  renderFilters();if(state.view==='month')renderMonth();else if(state.view==='plan'&&WORKING)renderPlan();else renderYear();
+ if($('#downloadPdf')){$('#downloadPdf').hidden=state.view==='plan';$('#downloadPdf').title=state.query?'Скачать выбранные результаты поиска в PDF':state.view==='load'?'Скачать программу года с выбранными фильтрами':'Скачать расписание месяца с выбранными фильтрами';}
+}
+function calendarPdfSnapshot(){
+ const mode=state.view==='load'?(state.query?'search':'year'):'month';
+ const selected=state.filters.map(k=>filterLabels[k]).filter(Boolean);if(state.query)selected.push('Поиск: '+state.query);
+ const item=e=>({id:e.id,title:e.title,dateLabel:visiblePeriod(e),time:timeLabel(e,true),venue:e.venue||(e.venues||[]).join(' · '),tone:tone(e),focus:e.focus||'',timing:(e.phases||e.time_blocks||[]).map(b=>[b.start_time||b.start||'',b.end_time||b.end||''].filter(Boolean).join('–')+' '+(b.label||b.title||b.description||'')+(b.venue?' · '+b.venue:'')),period:exhibitionPeriod(e)?'Выставка: '+visiblePeriod(e):e.date_range_end&&e.date_range_end!==e.date?range(e.date,e.date_range_end):'',units:unitsFor(e).filter(k=>participatingUnits(e).includes(k)||!normalize(e.venue||(e.venues||[]).join(' · ')).includes(normalize(businessUnits[k]))).map(k=>businessUnits[k]+(participatingUnits(e).includes(k)?' (участник)':'')),status:eventStatus(e)});
+ const months=[];
+ for(let m=0;m<12;m++){
+  if(mode==='month'&&m!==state.month)continue;
+  const meta=D.month_metadata[m];
+  if(mode==='year'){
+   const items=yearInMonth(m).map(item);if(items.length)months.push({name:meta.name,theme:monthThemesVisible?meta.theme:'',items,windows:[],days:[]});
+  }else{
+   const windows=planningWindows.filter(e=>e.start_date<=meta.days.at(-1)&&e.end_date>=meta.days[0]&&matches(e)).map(item);
+   const days=meta.days.map(date=>({date,label:pretty(date)+' · '+weekday(date),context:dayProgram(date),items:eventsOn(date).filter(matches).map(item)})).filter(day=>day.items.length||mode==='month'&&!state.filters.length&&!state.query);
+   if(days.length||windows.length)months.push({name:meta.name,theme:monthThemesVisible?meta.theme:'',items:[],windows,days});
+  }
+ }
+ const label=mode==='year'?'Программа года':mode==='search'?'Результаты поиска':D.month_metadata[state.month].name+' · расписание по дням';
+ const suffix=mode==='year'?'god':mode==='search'?'poisk':String(state.month+1).padStart(2,'0');
+ return {mode,label,working:WORKING,version:document.querySelector('meta[name="wine27-version"]')?.content||'',filters:selected,months,generated:'Сформировано '+new Intl.DateTimeFormat('ru-RU',{day:'numeric',month:'long',year:'numeric',timeZone:'Europe/Moscow'}).format(new Date()),filename:'Puls-goroda-2027-'+suffix+(state.filters.length||state.query?'-vyborka':'')+(WORKING?'-rabochaya':'')+'.pdf'};
+}
+let pdfExporterPromise=null;
+async function exportCalendarPdf(){
+ if(window.WINE27_PDF_BUSY)return;
+ const snapshot=calendarPdfSnapshot();
+ if(!snapshot.months.length){openDetail('Скачать PDF','<p>По выбранным фильтрам нет событий. Измените выбор и повторите скачивание.</p>');return;}
+ const button=$('#downloadPdf'),status=$('#pdfExportStatus');const original=button?.innerHTML;
+ window.WINE27_PDF_BUSY=true;if(button){button.disabled=true;button.setAttribute('aria-busy','true');button.textContent='Готовим PDF…';}if(status)status.textContent='Создаём PDF выбранной программы';
+ try{
+  if(!window.WINE27_PDF){if(!pdfExporterPromise)pdfExporterPromise=new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='/calendar-pdf.js?v='+encodeURIComponent(snapshot.version);s.onload=()=>window.WINE27_PDF?resolve():reject(Error('PDF renderer unavailable'));s.onerror=()=>{s.remove();pdfExporterPromise=null;reject(Error('PDF renderer unavailable'));};document.head.append(s);});await pdfExporterPromise;}
+  await window.WINE27_PDF.download(snapshot);if(status)status.textContent='PDF готов';
+ }catch(error){pdfExporterPromise=null;console.error('Calendar PDF export failed',error);if(status)status.textContent='Не удалось создать PDF';openDetail('Скачать PDF','<p>Не удалось создать файл. Проверьте соединение и попробуйте ещё раз.</p>');}
+ finally{window.WINE27_PDF_BUSY=false;if(button){button.disabled=false;button.removeAttribute('aria-busy');button.innerHTML=original;}}
 }
 function setView(view,m=state.month){state.view=view;state.month=Math.max(0,Math.min(11,Number(m)||0));history.replaceState(null,'','#'+(view==='month'?'month-'+(state.month+1):view));render();}
 function parseHash(){const hash=location.hash;const m=hash.match(/^#(?:month|load-month)-(\d+)$/);if(m){state.view='month';state.month=Math.max(0,Math.min(11,+m[1]-1));}else if(hash==='#plan'&&WORKING)state.view='plan';else state.view='load';}
@@ -174,6 +214,7 @@ document.addEventListener('click',e=>{
  if(b.id==='backYear')setView('load');
  if(b.id==='prevMonth'||b.id==='nextMonth')setView('month',state.month+(b.id==='prevMonth'?-1:1));
  if(b.id==='exportScenario')exportScenario();
+ if(b.id==='downloadPdf')exportCalendarPdf();
 });
 for(const dialog of [$('#detailDialog'),$('#filterDialog')])dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
 document.addEventListener('change',e=>{if(['jumpMonth','desktopMonth','monthSelect'].includes(e.target.id)&&e.target.value!==''){setView('month',+e.target.value);window.scrollTo({top:0});}});
@@ -210,5 +251,5 @@ function renderPlan(){
  $('#planMonth').onchange=e=>{state.month=+e.target.value;renderPlan();};
 }
 // Read-only surface for integrity and rendering checks; no additional recurrence engine.
-window.WINE27_MASTER={eventsOn,yearInMonth,timeLabel,matches,allEvents,allYears,unitsFor,isBranded,tone,businessUnits,brandedYearIds,source:D,expert:X,planningWindows,isBusiness,monthThemesVisible,participatingUnits};
+window.WINE27_MASTER={eventsOn,yearInMonth,timeLabel,matches,allEvents,allYears,unitsFor,isBranded,tone,businessUnits,brandedYearIds,source:D,expert:X,planningWindows,isBusiness,monthThemesVisible,participatingUnits,calendarPdfSnapshot};
 if(D.schema_version!=='wine27-master-2027/v1'||X.contentRevision!==D.contentRevision||P.contentRevision!==D.contentRevision||document.querySelector('meta[name="wine27-content"]')?.content!==D.contentRevision){$('#loadView').innerHTML='<p class="master-empty">Календарь обновляется. Обновите страницу через несколько секунд.</p>';}else{parseHash();render();}

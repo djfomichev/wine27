@@ -29,7 +29,7 @@ def normalized(html):
  html=re.sub(r'<meta name="wine27-version" content="[^"]*">','',html)
  return re.sub(r'\?v=[a-f0-9]+','',html)
 public,work=normalized(public),normalized(work)
-version=hashlib.sha256((public+work+bundle+runtime+css+read('work/lock.js')+read('calendar-bootstrap.js')).encode()).hexdigest()[:16]
+version=hashlib.sha256((public+work+bundle+runtime+css+read('work/lock.js')+read('calendar-bootstrap.js')+read('calendar-pdf.js')+read('pdf-assets/manifest.json')).encode()).hexdigest()[:16]
 for name,html in [('index.html',public),('work/index.html',work)]:
  html=re.sub(r'((?:href|src)="[^"<>]+\.(?:ico|png|svg|js|css))"',lambda m:m[1]+'"' if 'calendar/' in m[1] else m[1]+'?v='+version+'"',html)
  html=html.replace('</head>',f'<meta name="wine27-version" content="{version}"></head>')
