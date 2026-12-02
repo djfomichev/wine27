@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru" data-names-version="grid-20261202-20"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Дай городу имена · Белый мыс</title><meta name="description" content="Места Белого мыса, рабочие названия и ваши варианты."><meta name="theme-color" content="#004632"><link rel="icon" href="/favicon.svg"><link rel="preload" href="/ALS-Hauss-Next-Regular.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/ALS-Hauss-Next-Wide-Bold.woff2" as="font" type="font/woff2" crossorigin><style>@font-face { font-family: Hauss; src: url('/ALS-Hauss-Next-Regular.woff2') format('woff2'); font-weight: 400; font-display: swap }
+<html lang="ru" data-names-version="grid-20261202-21"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Дай городу имена · Белый мыс</title><meta name="description" content="Места Белого мыса, рабочие названия и ваши варианты."><meta name="theme-color" content="#004632"><link rel="icon" href="/favicon.svg"><link rel="preload" href="/ALS-Hauss-Next-Regular.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/ALS-Hauss-Next-Wide-Bold.woff2" as="font" type="font/woff2" crossorigin><style>@font-face { font-family: Hauss; src: url('/ALS-Hauss-Next-Regular.woff2') format('woff2'); font-weight: 400; font-display: swap }
 @font-face { font-family: HaussWide; src: url('/ALS-Hauss-Next-Wide-Bold.woff2') format('woff2'); font-weight: 700; font-display: swap }
 :root { --forest: #004632; --mint: #3cc896; --sand: #ffebd7; --ink: #151713; --muted: #4c5953; --rule: #cad3cc; --page-gap: clamp(10px, 2.4vw, 32px) }
 * { box-sizing: border-box }
@@ -26,15 +26,17 @@ a { color: inherit }
 .author, .variant input { width: 100%; min-width: 0; height: 54px; color: var(--ink); background: #fff; border: 1px solid #87968b; border-radius: 10px; padding: 10px 14px; font-size: 16px; scroll-margin-block: 80px }
 input::placeholder { color: #5b655f; opacity: 1 }
 input:focus { border-color: var(--forest) }
-.places-list { display: grid; container-type: inline-size; gap: clamp(18px, 3vw, 40px) }
+.places-list { display: grid; gap: clamp(18px, 3vw, 40px) }
 .place { --inset: clamp(12px, 2vw, 26px); display: grid; grid-template-areas: "title" "image" "copy" "answers"; min-width: 0; border: 1px solid var(--rule); border-radius: 15px; background: #fff; scroll-margin-top: 8px }
 .place-heading { grid-area: title; display: grid; grid-template-columns: 2.25ch minmax(0, 1fr); gap: 10px; align-items: baseline; padding: 12px var(--inset) }
 .place-num { color: var(--forest); font: 700 .85rem/1 HaussWide, Arial, sans-serif; font-variant-numeric: tabular-nums }
 .place h3 { font-size: clamp(21px, 4.4vw, 34px); letter-spacing: -.024em; overflow-wrap: break-word }
 .place figure { grid-area: image; min-width: 0 }
 .place picture { display: block }
-.place img { display: block; width: auto; height: auto; max-width: 100%; max-height: 56.25cqw; margin-inline: auto }
-.place[data-format="portrait"] img { max-height: min(100cqw, 440px) }
+.place img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover }
+#square-amphitheatre img { object-position: center 82% }
+#street-museum img { object-position: center 68% }
+#stairs-expo img { object-position: center 74% }
 .place figcaption { padding: 6px var(--inset) 0; color: var(--muted); font-size: 12px }
 .place-body { grid-area: copy; min-width: 0; padding: 12px var(--inset) 0 }
 .brief { font-size: clamp(16px, 1.45vw, 20px) }
@@ -71,9 +73,6 @@ footer a { color: var(--forest); font-size: 17px; padding: 4px 15px; border: 1px
   .mast { padding-block: 18px }
   .intro { grid-template-columns: minmax(0, 1fr) minmax(225px, 30%); align-items: center; gap: 24px; padding-block: 22px }
   .place { grid-template-columns: minmax(0, 48fr) minmax(0, 52fr); grid-template-rows: auto 1fr auto; grid-template-areas: "image title" "image copy" "answers answers"; overflow: hidden }
-  .place img, .place[data-format="portrait"] img { width: 100%; height: auto; aspect-ratio: 16 / 9; max-height: none; object-fit: cover }
-  #square-amphitheatre img { object-position: center 82% }
-  #stairs-expo img { object-position: center 74% }
   .place-heading { align-self: end; padding: var(--inset) var(--inset) 0; gap: 12px }
   .place-body { padding: 10px var(--inset) var(--inset) }
   .place figcaption { padding: 4px 10px 0 }
