@@ -32,9 +32,12 @@ const byId=new Map(D.events.map(e=>[e.id,e]));for(const y of D.year_events)for(c
 for(const e of D.events){assert(e.date.startsWith('2027-'));if(e.starts_at)assert(e.starts_at.startsWith(e.date),e.id+': timestamp drift');}
 const snapshot='../expo-20261129/before/data.js';
 if(fs.existsSync(snapshot)){const before={window:{}};vm.runInNewContext(fs.readFileSync(snapshot,'utf8'),before);const oldIds=new Set(before.window.CALENDAR_DATA.events.map(e=>e.id));assert([...oldIds].every(id=>byId.has(id)),'Existing stable event lost');}
+const resourceOverlap=[...cityReserved].filter(d=>reserved.has(d)).sort();
+const documentedOverlap=new Set((C.coordinationWindows||[]).flatMap(w=>dates(w.start_date,w.end_date)));assert.deepEqual([...documentedOverlap].sort(),resourceOverlap,'Every shared-team overlap must be explicitly flagged for coordination');
+for(const w of C.coordinationWindows||[]){assert.equal(w.status,'requires_coordination');for(const date of dates(w.start_date,w.end_date)){assert(reserved.has(date)&&cityReserved.has(date));assert(!sale.has(date));}}
 const report={date:'2026-12-10',allDays:365,datedEntries:D.events.length,yearEvents:D.year_events.length,
  businessWindows:C.planningWindows.length,availableForBusinessPlanningDays:sale.size,
  expoProgrammeAndTechnicalReserveDays:reserved.size,sharedCityProgrammeDays:cityReserved.size,
- actualExpoEntries:occupancy.size,directExpoConflicts:0,unexplainedGaps:uncovered,
+ actualExpoEntries:occupancy.size,directExpoConflicts:0,sharedCityAndExpoPreparationOverlap:resourceOverlap,coordinationRequired:C.coordinationWindows||[],unexplainedGaps:uncovered,
  interpretation:'Business dates are planning availability, not booked events or guaranteed revenue.'};
 if(process.env.WINE27_CAPACITY_REPORT)fs.writeFileSync(process.env.WINE27_CAPACITY_REPORT,JSON.stringify(report,null,2));console.log(JSON.stringify(report));
