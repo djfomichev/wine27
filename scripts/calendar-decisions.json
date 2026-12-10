@@ -2653,6 +2653,272 @@
       "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
       "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
       "month_theme": "Вино и море"
+    },
+    {
+      "id": "lavry-2027-10-04",
+      "date": "2027-10-04",
+      "title": "Национальный гастрономический конкурс «Лавры»",
+      "kind": "gastronomy_competition",
+      "venue": "Площадки города",
+      "venue_id": "venue-6fe31fd728",
+      "start_time": null,
+      "end_time": null,
+      "display_time": "По программе конкурса",
+      "time_anchor": "programme",
+      "starts_at": null,
+      "ends_at": null,
+      "ends_next_day": false,
+      "parent_id": "lavry",
+      "year_event_ids": [
+        "lavry"
+      ],
+      "categories": [
+        "gastro",
+        "city",
+        "partner"
+      ],
+      "planning_status": "planned",
+      "calendar_status": "planned",
+      "month_visible": true,
+      "year_visible": false,
+      "timezone": "Europe/Moscow",
+      "sort_index": 999100,
+      "guest_conditions": [],
+      "description": "4–10 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
+      "public_description": "4–10 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
+      "co_organizers": [
+        "Белый мыс",
+        "HURMA"
+      ],
+      "official_url": "https://lavryawards.ru/"
+    },
+    {
+      "id": "lavry-2027-10-05",
+      "date": "2027-10-05",
+      "title": "Национальный гастрономический конкурс «Лавры»",
+      "kind": "gastronomy_competition",
+      "venue": "Площадки города",
+      "venue_id": "venue-6fe31fd728",
+      "start_time": null,
+      "end_time": null,
+      "display_time": "По программе конкурса",
+      "time_anchor": "programme",
+      "starts_at": null,
+      "ends_at": null,
+      "ends_next_day": false,
+      "parent_id": "lavry",
+      "year_event_ids": [
+        "lavry"
+      ],
+      "categories": [
+        "gastro",
+        "city",
+        "partner"
+      ],
+      "planning_status": "planned",
+      "calendar_status": "planned",
+      "month_visible": true,
+      "year_visible": false,
+      "timezone": "Europe/Moscow",
+      "sort_index": 999100,
+      "guest_conditions": [],
+      "description": "4–10 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
+      "public_description": "4–10 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
+      "co_organizers": [
+        "Белый мыс",
+        "HURMA"
+      ],
+      "official_url": "https://lavryawards.ru/"
+    },
+    {
+      "id": "lavry-2027-10-06",
+      "date": "2027-10-06",
+      "title": "Национальный гастрономический конкурс «Лавры»",
+      "kind": "gastronomy_competition",
+      "venue": "Площадки города",
+      "venue_id": "venue-6fe31fd728",
+      "start_time": null,
+      "end_time": null,
+      "display_time": "По программе конкурса",
+      "time_anchor": "programme",
+      "starts_at": null,
+      "ends_at": null,
+      "ends_next_day": false,
+      "parent_id": "lavry",
+      "year_event_ids": [
+        "lavry"
+      ],
+      "categories": [
+        "gastro",
+        "city",
+        "partner"
+      ],
+      "planning_status": "planned",
+      "calendar_status": "planned",
+      "month_visible": true,
+      "year_visible": false,
+      "timezone": "Europe/Moscow",
+      "sort_index": 999100,
+      "guest_conditions": [],
+      "description": "4–10 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
+      "public_description": "4–10 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
+      "co_organizers": [
+        "Белый мыс",
+        "HURMA"
+      ],
+      "official_url": "https://lavryawards.ru/"
+    },
+    {
+      "id": "lavry-2027-10-07",
+      "date": "2027-10-07",
+      "title": "Национальный гастрономический конкурс «Лавры»",
+      "kind": "gastronomy_competition",
+      "venue": "Площадки города",
+      "venue_id": "venue-6fe31fd728",
+      "start_time": null,
+      "end_time": null,
+      "display_time": "По программе конкурса",
+      "time_anchor": "programme",
+      "starts_at": null,
+      "ends_at": null,
+      "ends_next_day": false,
+      "parent_id": "lavry",
+      "year_event_ids": [
+        "lavry"
+      ],
+      "categories": [
+        "gastro",
+        "city",
+        "partner"
+      ],
+      "planning_status": "planned",
+      "calendar_status": "planned",
+      "month_visible": true,
+      "year_visible": false,
+      "timezone": "Europe/Moscow",
+      "sort_index": 999100,
+      "guest_conditions": [],
+      "description": "4–10 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
+      "public_description": "4–10 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
+      "co_organizers": [
+        "Белый мыс",
+        "HURMA"
+      ],
+      "official_url": "https://lavryawards.ru/"
+    },
+    {
+      "id": "lavry-2027-10-08",
+      "date": "2027-10-08",
+      "title": "Национальный гастрономический конкурс «Лавры»",
+      "kind": "gastronomy_competition",
+      "venue": "Площадки города",
+      "venue_id": "venue-6fe31fd728",
+      "start_time": null,
+      "end_time": null,
+      "display_time": "По программе конкурса",
+      "time_anchor": "programme",
+      "starts_at": null,
+      "ends_at": null,
+      "ends_next_day": false,
+      "parent_id": "lavry",
+      "year_event_ids": [
+        "lavry"
+      ],
+      "categories": [
+        "gastro",
+        "city",
+        "partner"
+      ],
+      "planning_status": "planned",
+      "calendar_status": "planned",
+      "month_visible": true,
+      "year_visible": false,
+      "timezone": "Europe/Moscow",
+      "sort_index": 999100,
+      "guest_conditions": [],
+      "description": "4–10 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
+      "public_description": "4–10 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
+      "co_organizers": [
+        "Белый мыс",
+        "HURMA"
+      ],
+      "official_url": "https://lavryawards.ru/"
+    },
+    {
+      "id": "lavry-2027-10-09",
+      "date": "2027-10-09",
+      "title": "Национальный гастрономический конкурс «Лавры»",
+      "kind": "gastronomy_competition",
+      "venue": "Площадки города",
+      "venue_id": "venue-6fe31fd728",
+      "start_time": null,
+      "end_time": null,
+      "display_time": "По программе конкурса",
+      "time_anchor": "programme",
+      "starts_at": null,
+      "ends_at": null,
+      "ends_next_day": false,
+      "parent_id": "lavry",
+      "year_event_ids": [
+        "lavry"
+      ],
+      "categories": [
+        "gastro",
+        "city",
+        "partner"
+      ],
+      "planning_status": "planned",
+      "calendar_status": "planned",
+      "month_visible": true,
+      "year_visible": false,
+      "timezone": "Europe/Moscow",
+      "sort_index": 999100,
+      "guest_conditions": [],
+      "description": "4–10 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
+      "public_description": "4–10 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
+      "co_organizers": [
+        "Белый мыс",
+        "HURMA"
+      ],
+      "official_url": "https://lavryawards.ru/"
+    },
+    {
+      "id": "lavry-2027-10-10",
+      "date": "2027-10-10",
+      "title": "Национальный гастрономический конкурс «Лавры»",
+      "kind": "gastronomy_competition",
+      "venue": "Площадки города",
+      "venue_id": "venue-6fe31fd728",
+      "start_time": null,
+      "end_time": null,
+      "display_time": "По программе конкурса",
+      "time_anchor": "programme",
+      "starts_at": null,
+      "ends_at": null,
+      "ends_next_day": false,
+      "parent_id": "lavry",
+      "year_event_ids": [
+        "lavry"
+      ],
+      "categories": [
+        "gastro",
+        "city",
+        "partner"
+      ],
+      "planning_status": "planned",
+      "calendar_status": "planned",
+      "month_visible": true,
+      "year_visible": false,
+      "timezone": "Europe/Moscow",
+      "sort_index": 999100,
+      "guest_conditions": [],
+      "description": "4–10 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
+      "public_description": "4–10 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
+      "co_organizers": [
+        "Белый мыс",
+        "HURMA"
+      ],
+      "official_url": "https://lavryawards.ru/"
     }
   ],
   "addedYearEvents": [
@@ -2958,10 +3224,46 @@
         "art"
       ],
       "first_start_label": "В часы работы Экспо"
+    },
+    {
+      "id": "lavry",
+      "start_date": "2027-10-04",
+      "end_date": "2027-10-10",
+      "title": "Национальный гастрономический конкурс «Лавры»",
+      "venues": [
+        "Площадки города"
+      ],
+      "venue_ids": [
+        "venue-6fe31fd728"
+      ],
+      "description": "4–10 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
+      "status": "planned",
+      "year_visible": true,
+      "event_ids": [
+        "lavry-2027-10-04",
+        "lavry-2027-10-05",
+        "lavry-2027-10-06",
+        "lavry-2027-10-07",
+        "lavry-2027-10-08",
+        "lavry-2027-10-09",
+        "lavry-2027-10-10"
+      ],
+      "categories": [
+        "gastro",
+        "city",
+        "partner"
+      ],
+      "is_festival": false,
+      "first_start_label": "По программе конкурса",
+      "co_organizers": [
+        "Белый мыс",
+        "HURMA"
+      ],
+      "official_url": "https://lavryawards.ru/"
     }
   ],
   "expertProgrammeVisible": false,
-  "updatedLabel": "Обновлено 30 ноября",
+  "updatedLabel": "Обновлено 10 декабря",
   "eventOverrides": {
     "w27-checked-0220-0044": {
       "venue": "Экспо",
@@ -4306,6 +4608,29 @@
       "title": "Деловые события Экспо",
       "focus": "Отраслевые конференции и деловые встречи",
       "start_date": "2027-10-01",
+      "end_date": "2027-10-03",
+      "venues": [
+        "Экспо"
+      ],
+      "venue_ids": [
+        "expo"
+      ],
+      "categories": [
+        "business"
+      ],
+      "event_ids": [],
+      "planning_window": true,
+      "date_status": "preliminary",
+      "description": "Отраслевые конференции и деловые встречи. Проведение по заявкам; конкретные даты, формат и состав участников согласуются. Это предварительный период планирования, не подтверждённая бронь.",
+      "status": "proposed",
+      "booking_status": "not_confirmed",
+      "expo_confirmation": "required"
+    },
+    {
+      "id": "expo-business-window-10-after-lavry",
+      "title": "Деловые события Экспо",
+      "focus": "Отраслевые конференции и деловые встречи",
+      "start_date": "2027-10-11",
       "end_date": "2027-10-13",
       "venues": [
         "Экспо"
@@ -4365,7 +4690,8 @@
     "exhibition-nov"
   ],
   "brandedAdditions": [
-    "rose"
+    "rose",
+    "lavry"
   ],
   "brandedRemovals": [
     "city-reads",
@@ -4514,5 +4840,16 @@
     4,
     11
   ],
-  "monthThemesVisible": false
+  "monthThemesVisible": false,
+  "cityProgrammeReservations": [
+    {
+      "id": "lavry-city-reserve",
+      "start_date": "2027-10-04",
+      "end_date": "2027-10-10",
+      "title": "Национальный гастрономический конкурс «Лавры»",
+      "scope": "shared_city_programme",
+      "blocks_business_windows": true,
+      "reason": "Приоритет общегородской программы «Лавры» совместно с HURMA; площадки уточняются. Резерв общей команды не является бронированием Экспо."
+    }
+  ]
 }

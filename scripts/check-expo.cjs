@@ -25,16 +25,16 @@ const sale=new Map();for(const w of C.planningWindows){
  assert.deepEqual(w.categories,['business']);assert(w.event_ids.length===0&&w.focus);
  for(const d of dates(w.start_date,w.end_date)){assert(!sale.has(d),d+': duplicate business window');assert(!reserved.has(d),`${d}: business overlaps ${reserved.get(d)}`);assert(!occupancy.has(d),d+': business overlaps programme');sale.set(d,w.id);}
 }
-const cityReserved=new Set([['2027-01-01','2027-01-10'],['2027-05-01','2027-05-10'],['2027-06-12','2027-06-14'],['2027-12-21','2027-12-31']].flatMap(([a,b])=>dates(a,b)));
+const cityReserved=new Set([['2027-01-01','2027-01-10'],['2027-05-01','2027-05-10'],['2027-06-12','2027-06-14'],['2027-12-21','2027-12-31'],...(C.cityProgrammeReservations||[]).filter(e=>e.blocks_business_windows).map(e=>[e.start_date,e.end_date])].flatMap(([a,b])=>dates(a,b)));
 for(const d of cityReserved)assert(!sale.has(d),d+': business overlaps city holiday workload');
 const uncovered=dates('2027-01-01','2027-12-31').filter(d=>!sale.has(d)&&!reserved.has(d)&&!cityReserved.has(d));assert.deepEqual(uncovered,[],'Unexplained capacity gaps');
 const byId=new Map(D.events.map(e=>[e.id,e]));for(const y of D.year_events)for(const id of y.event_ids)assert(byId.has(id),y.id+': missing child '+id);
 for(const e of D.events){assert(e.date.startsWith('2027-'));if(e.starts_at)assert(e.starts_at.startsWith(e.date),e.id+': timestamp drift');}
 const snapshot='../expo-20261129/before/data.js';
 if(fs.existsSync(snapshot)){const before={window:{}};vm.runInNewContext(fs.readFileSync(snapshot,'utf8'),before);const oldIds=new Set(before.window.CALENDAR_DATA.events.map(e=>e.id));assert([...oldIds].every(id=>byId.has(id)),'Existing stable event lost');}
-const report={date:'2026-11-29',allDays:365,datedEntries:D.events.length,yearEvents:D.year_events.length,
+const report={date:'2026-12-10',allDays:365,datedEntries:D.events.length,yearEvents:D.year_events.length,
  businessWindows:C.planningWindows.length,availableForBusinessPlanningDays:sale.size,
  expoProgrammeAndTechnicalReserveDays:reserved.size,sharedCityProgrammeDays:cityReserved.size,
  actualExpoEntries:occupancy.size,directExpoConflicts:0,unexplainedGaps:uncovered,
  interpretation:'Business dates are planning availability, not booked events or guaranteed revenue.'};
-if(fs.existsSync('../expo-20261129'))fs.writeFileSync('../expo-20261129/capacity-audit.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report));
+if(process.env.WINE27_CAPACITY_REPORT)fs.writeFileSync(process.env.WINE27_CAPACITY_REPORT,JSON.stringify(report,null,2));console.log(JSON.stringify(report));
