@@ -2919,6 +2919,238 @@
         "HURMA"
       ],
       "official_url": "https://lavryawards.ru/"
+    },
+    {
+      "id": "maslenitsa-2027-03-08",
+      "date": "2027-03-08",
+      "title": "Масленичная неделя",
+      "kind": "maslenitsa",
+      "venue": "Площадки города",
+      "venue_id": "venue-6fe31fd728",
+      "start_time": null,
+      "end_time": null,
+      "display_time": "По программе праздника",
+      "time_anchor": "programme",
+      "starts_at": null,
+      "ends_at": null,
+      "ends_next_day": false,
+      "parent_id": "maslenitsa-week",
+      "year_event_ids": [
+        "maslenitsa-week"
+      ],
+      "categories": [
+        "city",
+        "gastro"
+      ],
+      "planning_status": "planned",
+      "calendar_status": "planned",
+      "month_visible": true,
+      "year_visible": false,
+      "timezone": "Europe/Moscow",
+      "sort_index": 999110,
+      "guest_conditions": [],
+      "description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "public_description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "official_url": "https://azbyka.ru/days/2027-03-14"
+    },
+    {
+      "id": "maslenitsa-2027-03-09",
+      "date": "2027-03-09",
+      "title": "Масленичная неделя",
+      "kind": "maslenitsa",
+      "venue": "Площадки города",
+      "venue_id": "venue-6fe31fd728",
+      "start_time": null,
+      "end_time": null,
+      "display_time": "По программе праздника",
+      "time_anchor": "programme",
+      "starts_at": null,
+      "ends_at": null,
+      "ends_next_day": false,
+      "parent_id": "maslenitsa-week",
+      "year_event_ids": [
+        "maslenitsa-week"
+      ],
+      "categories": [
+        "city",
+        "gastro"
+      ],
+      "planning_status": "planned",
+      "calendar_status": "planned",
+      "month_visible": true,
+      "year_visible": false,
+      "timezone": "Europe/Moscow",
+      "sort_index": 999110,
+      "guest_conditions": [],
+      "description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "public_description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "official_url": "https://azbyka.ru/days/2027-03-14"
+    },
+    {
+      "id": "maslenitsa-2027-03-10",
+      "date": "2027-03-10",
+      "title": "Масленичная неделя",
+      "kind": "maslenitsa",
+      "venue": "Площадки города",
+      "venue_id": "venue-6fe31fd728",
+      "start_time": null,
+      "end_time": null,
+      "display_time": "По программе праздника",
+      "time_anchor": "programme",
+      "starts_at": null,
+      "ends_at": null,
+      "ends_next_day": false,
+      "parent_id": "maslenitsa-week",
+      "year_event_ids": [
+        "maslenitsa-week"
+      ],
+      "categories": [
+        "city",
+        "gastro"
+      ],
+      "planning_status": "planned",
+      "calendar_status": "planned",
+      "month_visible": true,
+      "year_visible": false,
+      "timezone": "Europe/Moscow",
+      "sort_index": 999110,
+      "guest_conditions": [],
+      "description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "public_description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "official_url": "https://azbyka.ru/days/2027-03-14"
+    },
+    {
+      "id": "maslenitsa-2027-03-11",
+      "date": "2027-03-11",
+      "title": "Масленичная неделя",
+      "kind": "maslenitsa",
+      "venue": "Площадки города",
+      "venue_id": "venue-6fe31fd728",
+      "start_time": null,
+      "end_time": null,
+      "display_time": "По программе праздника",
+      "time_anchor": "programme",
+      "starts_at": null,
+      "ends_at": null,
+      "ends_next_day": false,
+      "parent_id": "maslenitsa-week",
+      "year_event_ids": [
+        "maslenitsa-week"
+      ],
+      "categories": [
+        "city",
+        "gastro"
+      ],
+      "planning_status": "planned",
+      "calendar_status": "planned",
+      "month_visible": true,
+      "year_visible": false,
+      "timezone": "Europe/Moscow",
+      "sort_index": 999110,
+      "guest_conditions": [],
+      "description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "public_description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "official_url": "https://azbyka.ru/days/2027-03-14"
+    },
+    {
+      "id": "maslenitsa-2027-03-12",
+      "date": "2027-03-12",
+      "title": "Масленичная неделя",
+      "kind": "maslenitsa",
+      "venue": "Площадки города",
+      "venue_id": "venue-6fe31fd728",
+      "start_time": null,
+      "end_time": null,
+      "display_time": "По программе праздника",
+      "time_anchor": "programme",
+      "starts_at": null,
+      "ends_at": null,
+      "ends_next_day": false,
+      "parent_id": "maslenitsa-week",
+      "year_event_ids": [
+        "maslenitsa-week"
+      ],
+      "categories": [
+        "city",
+        "gastro"
+      ],
+      "planning_status": "planned",
+      "calendar_status": "planned",
+      "month_visible": true,
+      "year_visible": false,
+      "timezone": "Europe/Moscow",
+      "sort_index": 999110,
+      "guest_conditions": [],
+      "description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "public_description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "official_url": "https://azbyka.ru/days/2027-03-14"
+    },
+    {
+      "id": "maslenitsa-2027-03-13",
+      "date": "2027-03-13",
+      "title": "Масленичная неделя",
+      "kind": "maslenitsa",
+      "venue": "Площадки города",
+      "venue_id": "venue-6fe31fd728",
+      "start_time": null,
+      "end_time": null,
+      "display_time": "По программе праздника",
+      "time_anchor": "programme",
+      "starts_at": null,
+      "ends_at": null,
+      "ends_next_day": false,
+      "parent_id": "maslenitsa-week",
+      "year_event_ids": [
+        "maslenitsa-week"
+      ],
+      "categories": [
+        "city",
+        "gastro"
+      ],
+      "planning_status": "planned",
+      "calendar_status": "planned",
+      "month_visible": true,
+      "year_visible": false,
+      "timezone": "Europe/Moscow",
+      "sort_index": 999110,
+      "guest_conditions": [],
+      "description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "public_description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "official_url": "https://azbyka.ru/days/2027-03-14"
+    },
+    {
+      "id": "maslenitsa-2027-03-14",
+      "date": "2027-03-14",
+      "title": "Масленица: городской праздник",
+      "kind": "maslenitsa",
+      "venue": "Площадки города",
+      "venue_id": "venue-6fe31fd728",
+      "start_time": null,
+      "end_time": null,
+      "display_time": "По программе праздника",
+      "time_anchor": "programme",
+      "starts_at": null,
+      "ends_at": null,
+      "ends_next_day": false,
+      "parent_id": "maslenitsa",
+      "year_event_ids": [
+        "maslenitsa-week",
+        "maslenitsa"
+      ],
+      "categories": [
+        "city",
+        "gastro"
+      ],
+      "planning_status": "planned",
+      "calendar_status": "planned",
+      "month_visible": true,
+      "year_visible": false,
+      "timezone": "Europe/Moscow",
+      "sort_index": 999110,
+      "guest_conditions": [],
+      "description": "Главный городской праздник Масленицы — 14 марта. Формат, время и площадки программы уточняются.",
+      "public_description": "Главный городской праздник Масленицы — 14 марта. Формат, время и площадки программы уточняются.",
+      "official_url": "https://azbyka.ru/days/2027-03-14"
     }
   ],
   "addedYearEvents": [
@@ -3260,10 +3492,64 @@
         "HURMA"
       ],
       "official_url": "https://lavryawards.ru/"
+    },
+    {
+      "id": "maslenitsa-week",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-14",
+      "title": "Масленичная неделя",
+      "venues": [
+        "Площадки города"
+      ],
+      "venue_ids": [
+        "venue-6fe31fd728"
+      ],
+      "description": "Масленичная неделя 8–14 марта. Главный городской праздник — 14 марта. Расписание и площадки уточняются.",
+      "status": "planned",
+      "year_visible": true,
+      "event_ids": [
+        "maslenitsa-2027-03-08",
+        "maslenitsa-2027-03-09",
+        "maslenitsa-2027-03-10",
+        "maslenitsa-2027-03-11",
+        "maslenitsa-2027-03-12",
+        "maslenitsa-2027-03-13",
+        "maslenitsa-2027-03-14"
+      ],
+      "categories": [
+        "city",
+        "gastro"
+      ],
+      "is_festival": false,
+      "first_start_label": "По программе праздника"
+    },
+    {
+      "id": "maslenitsa",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-14",
+      "title": "Масленица: городской праздник",
+      "venues": [
+        "Площадки города"
+      ],
+      "venue_ids": [
+        "venue-6fe31fd728"
+      ],
+      "description": "Главный городской праздник Масленицы — 14 марта. Формат, время и площадки программы уточняются.",
+      "status": "planned",
+      "year_visible": true,
+      "event_ids": [
+        "maslenitsa-2027-03-14"
+      ],
+      "categories": [
+        "city",
+        "gastro"
+      ],
+      "is_festival": false,
+      "first_start_label": "По программе праздника"
     }
   ],
   "expertProgrammeVisible": false,
-  "updatedLabel": "Обновлено 10 декабря",
+  "updatedLabel": "Обновлено 11 декабря",
   "eventOverrides": {
     "w27-checked-0220-0044": {
       "venue": "Экспо",
@@ -4145,28 +4431,36 @@
       ]
     },
     "design-taste-2027-04-03-market": {
-      "date": "2027-03-13",
+      "date": "2027-03-06",
       "month_theme": "Открываем розэ",
-      "starts_at": "2027-03-13T12:00:00+03:00",
-      "sort_index": 1
+      "starts_at": "2027-03-06T12:00:00+03:00",
+      "sort_index": 1,
+      "description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные.",
+      "public_description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные."
     },
     "design-taste-2027-04-03-talk": {
-      "date": "2027-03-13",
+      "date": "2027-03-06",
       "month_theme": "Открываем розэ",
-      "starts_at": "2027-03-13T14:00:00+03:00",
-      "sort_index": 2
+      "starts_at": "2027-03-06T14:00:00+03:00",
+      "sort_index": 2,
+      "description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные.",
+      "public_description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные."
     },
     "design-taste-2027-04-04-market": {
-      "date": "2027-03-14",
+      "date": "2027-03-07",
       "month_theme": "Открываем розэ",
-      "starts_at": "2027-03-14T12:00:00+03:00",
-      "sort_index": 0
+      "starts_at": "2027-03-07T12:00:00+03:00",
+      "sort_index": 0,
+      "description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные.",
+      "public_description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные."
     },
     "design-taste-2027-04-04-talk": {
-      "date": "2027-03-14",
+      "date": "2027-03-07",
       "month_theme": "Открываем розэ",
-      "starts_at": "2027-03-14T14:00:00+03:00",
-      "sort_index": 2
+      "starts_at": "2027-03-07T14:00:00+03:00",
+      "sort_index": 2,
+      "description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные.",
+      "public_description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные."
     },
     "w27-checked-0313-0087": {
       "sort_index": 0
@@ -4234,6 +4528,18 @@
       "public_description": "Камерный концерт приглашённого артиста: музыка и разговор со зрителями об истории песен. Днём — отдельная запись подкаста с этим же гостем. Приглашённый артист и состав участников согласуются.",
       "artist_options": [],
       "guest_conditions": []
+    },
+    "w27-checked-0222-0052": {
+      "title": "Мужской стендап-вечер",
+      "kind": "standup",
+      "description": "Мужской стендап-вечер: выступления приглашённых стендап-комиков. Мужской состав. Участники и программа уточняются.",
+      "public_description": "Мужской стендап-вечер: выступления приглашённых стендап-комиков. Мужской состав. Участники и программа уточняются.",
+      "categories": [
+        "art",
+        "city"
+      ],
+      "time_blocks": [],
+      "artist_options": []
     }
   },
   "yearOverrides": {
@@ -4299,10 +4605,10 @@
       ]
     },
     "design-taste": {
-      "start_date": "2027-03-13",
-      "end_date": "2027-03-14",
+      "start_date": "2027-03-06",
+      "end_date": "2027-03-07",
       "date_status": "preliminary",
-      "description": "Предметный дизайн для стола: посуда, стекло и сервировка. Маркет и встречи с авторами и ресторанной командой. Предварительно 13–14 марта."
+      "description": "Предметный дизайн для стола: посуда, стекло и сервировка. Маркет и встречи с авторами и ресторанной командой. Предварительно 6–7 марта, в праздничные выходные перед 8 марта."
     },
     "march8": {
       "title": "Праздничный концерт к 8 марта",
@@ -4347,6 +4653,14 @@
         "museum"
       ],
       "description": "Большая выставка современного искусства. Месячный показ в Экспо. Ежегодный цикл: апрель и ноябрь. Кураторская программа, состав работ и точные часы посещения согласуются. При участии Музея вина."
+    },
+    "jazz-feb": {
+      "title": "Мужской стендап-вечер",
+      "description": "Мужской стендап-вечер: выступления приглашённых стендап-комиков. Мужской состав. Участники и программа уточняются.",
+      "categories": [
+        "art",
+        "city"
+      ]
     }
   },
   "planningWindows": [
@@ -4424,7 +4738,30 @@
       "title": "Деловые события Экспо",
       "focus": "Гостеприимство, ресторанный бизнес и дизайн",
       "start_date": "2027-03-01",
-      "end_date": "2027-03-10",
+      "end_date": "2027-03-03",
+      "venues": [
+        "Экспо"
+      ],
+      "venue_ids": [
+        "expo"
+      ],
+      "categories": [
+        "business"
+      ],
+      "event_ids": [],
+      "planning_window": true,
+      "date_status": "preliminary",
+      "description": "Гостеприимство, ресторанный бизнес и дизайн. Проведение по заявкам; конкретные даты, формат и состав участников согласуются. Это предварительный период планирования, не подтверждённая бронь.",
+      "status": "proposed",
+      "booking_status": "not_confirmed",
+      "expo_confirmation": "required"
+    },
+    {
+      "id": "expo-business-window-03-between",
+      "title": "Деловые события Экспо",
+      "focus": "Гостеприимство, ресторанный бизнес и дизайн",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-13",
       "venues": [
         "Экспо"
       ],
@@ -4446,7 +4783,7 @@
       "id": "expo-business-window-03b",
       "title": "Деловые события Экспо",
       "focus": "Короткие деловые встречи и презентации",
-      "start_date": "2027-03-16",
+      "start_date": "2027-03-15",
       "end_date": "2027-03-19",
       "venues": [
         "Экспо"
@@ -4668,7 +5005,8 @@
   ],
   "brandedAdditions": [
     "rose",
-    "lavry"
+    "lavry",
+    "maslenitsa"
   ],
   "brandedRemovals": [
     "city-reads",
@@ -4706,8 +5044,8 @@
     },
     {
       "id": "design-setup",
-      "start_date": "2027-03-11",
-      "end_date": "2027-03-12",
+      "start_date": "2027-03-04",
+      "end_date": "2027-03-05",
       "title": "Монтаж «Дизайна со вкусом»",
       "kind": "setup",
       "status": "planning_reserve",
@@ -4715,8 +5053,8 @@
     },
     {
       "id": "design-show",
-      "start_date": "2027-03-13",
-      "end_date": "2027-03-14",
+      "start_date": "2027-03-06",
+      "end_date": "2027-03-07",
       "title": "Дизайн со вкусом",
       "kind": "programme",
       "status": "planning_reserve",
@@ -4724,8 +5062,8 @@
     },
     {
       "id": "design-strike",
-      "start_date": "2027-03-15",
-      "end_date": "2027-03-15",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-08",
       "title": "Демонтаж «Дизайна со вкусом»",
       "kind": "strike",
       "status": "planning_reserve",
@@ -4827,6 +5165,15 @@
       "scope": "shared_city_programme",
       "blocks_business_windows": true,
       "reason": "Приоритет общегородской программы «Лавры» совместно с HURMA; площадки уточняются. 14–17 октября пересекаются с предварительной подготовкой Винного форума в Экспо: согласовать независимую работу залов и команд. Резерв общей команды не является бронированием Экспо."
+    },
+    {
+      "id": "maslenitsa-city-reserve",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-14",
+      "title": "Масленица: городской праздник",
+      "scope": "shared_city_programme",
+      "blocks_business_windows": true,
+      "reason": "Главный общегородской праздник Масленицы. Площадки и программа уточняются; это резерв общей команды, а не бронь Экспо."
     }
   ],
   "coordinationWindows": [

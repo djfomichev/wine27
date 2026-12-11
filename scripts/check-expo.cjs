@@ -14,8 +14,8 @@ for(const [id,a,b,count]of seasons){
  assert.equal(D.display_periods[id].start,a);assert.equal(D.display_periods[id].end,b);
 }
 assert(!D.events.some(e=>e.parent_id?.startsWith('exhibition-')&&e.date>='2027-05-01'&&e.date<='2027-10-31'));
-const design=D.year_events.find(e=>e.id==='design-taste');assert.equal(design.start_date,'2027-03-13');assert.equal(design.end_date,'2027-03-14');
-for(const id of design.event_ids){const e=D.events.find(e=>e.id===id);assert(['2027-03-13','2027-03-14'].includes(e.date));assert(e.starts_at.startsWith(e.date));}
+const design=D.year_events.find(e=>e.id==='design-taste');assert.equal(design.start_date,'2027-03-06');assert.equal(design.end_date,'2027-03-07');
+for(const id of design.event_ids){const e=D.events.find(e=>e.id===id);assert(['2027-03-06','2027-03-07'].includes(e.date));assert(e.starts_at.startsWith(e.date));}
 const occupancy=new Map();
 for(const e of D.events.filter(e=>e.venue==='Экспо')){assert(!occupancy.has(e.date),`${e.date}: ${occupancy.get(e.date)} / ${e.title}`);occupancy.set(e.date,e.title);}
 const reserved=new Map();for(const r of C.expoReservations)for(const d of dates(r.start_date,r.end_date)){assert(!reserved.has(d),`${d}: double reserve`);reserved.set(d,r.id);}
@@ -35,7 +35,7 @@ if(fs.existsSync(snapshot)){const before={window:{}};vm.runInNewContext(fs.readF
 const resourceOverlap=[...cityReserved].filter(d=>reserved.has(d)).sort();
 const documentedOverlap=new Set((C.coordinationWindows||[]).flatMap(w=>dates(w.start_date,w.end_date)));assert.deepEqual([...documentedOverlap].sort(),resourceOverlap,'Every shared-team overlap must be explicitly flagged for coordination');
 for(const w of C.coordinationWindows||[]){assert.equal(w.status,'requires_coordination');for(const date of dates(w.start_date,w.end_date)){assert(reserved.has(date)&&cityReserved.has(date));assert(!sale.has(date));}}
-const report={date:'2026-12-10',allDays:365,datedEntries:D.events.length,yearEvents:D.year_events.length,
+const report={date:'2026-12-11',allDays:365,datedEntries:D.events.length,yearEvents:D.year_events.length,
  businessWindows:C.planningWindows.length,availableForBusinessPlanningDays:sale.size,
  expoProgrammeAndTechnicalReserveDays:reserved.size,sharedCityProgrammeDays:cityReserved.size,
  actualExpoEntries:occupancy.size,directExpoConflicts:0,sharedCityAndExpoPreparationOverlap:resourceOverlap,coordinationRequired:C.coordinationWindows||[],unexplainedGaps:uncovered,
