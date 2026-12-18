@@ -157,7 +157,8 @@
     "Леонида Агутина": "приглашённого артиста",
     "Владимира Преснякова": "приглашённого артиста",
     "Леонид Агутин": "приглашённый артист",
-    "Владимир Пресняков": "приглашённый артист"
+    "Владимир Пресняков": "приглашённый артист",
+    "Уикенд розэ": "Розовый уикенд"
   },
   "addedEvents": [
     {
@@ -440,16 +441,16 @@
       "title": "«Дизайн со вкусом»: посуда, стекло и сервировка",
       "venue": "Экспо",
       "kind": "special",
-      "description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные.",
+      "description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола.",
       "parent_id": "design-taste",
       "year_visible": false,
       "month_visible": true,
       "timezone": "Europe/Moscow",
       "month_theme": "Вино за столом",
-      "planning_status": "editorial_proposal",
+      "planning_status": "planned",
       "booking_status": "not_confirmed",
       "calendar_status": "planned",
-      "public_description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные.",
+      "public_description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола.",
       "venue_id": "expo",
       "time_anchor": "fixed",
       "display_time": "12:00",
@@ -466,7 +467,7 @@
         "festival"
       ],
       "guest_conditions": [],
-      "date_status": "preliminary",
+      "date_status": "planned",
       "artist_options": []
     },
     {
@@ -477,16 +478,16 @@
       "title": "«Дизайн со вкусом»: встреча с предметным дизайнером",
       "venue": "Коворкинг",
       "kind": "special",
-      "description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные.",
+      "description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола.",
       "parent_id": "design-taste",
       "year_visible": false,
       "month_visible": true,
       "timezone": "Europe/Moscow",
       "month_theme": "Вино за столом",
-      "planning_status": "editorial_proposal",
+      "planning_status": "planned",
       "booking_status": "not_confirmed",
       "calendar_status": "planned",
-      "public_description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные.",
+      "public_description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола.",
       "venue_id": "coworking",
       "time_anchor": "fixed",
       "display_time": "14:00",
@@ -503,7 +504,7 @@
         "festival"
       ],
       "guest_conditions": [],
-      "date_status": "preliminary",
+      "date_status": "planned",
       "artist_options": []
     },
     {
@@ -514,16 +515,16 @@
       "title": "«Дизайн со вкусом»: посуда, стекло и сервировка",
       "venue": "Экспо",
       "kind": "special",
-      "description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные.",
+      "description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола.",
       "parent_id": "design-taste",
       "year_visible": false,
       "month_visible": true,
       "timezone": "Europe/Moscow",
       "month_theme": "Вино за столом",
-      "planning_status": "editorial_proposal",
+      "planning_status": "planned",
       "booking_status": "not_confirmed",
       "calendar_status": "planned",
-      "public_description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные.",
+      "public_description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола.",
       "venue_id": "expo",
       "time_anchor": "fixed",
       "display_time": "12:00",
@@ -540,7 +541,7 @@
         "festival"
       ],
       "guest_conditions": [],
-      "date_status": "preliminary",
+      "date_status": "planned",
       "artist_options": []
     },
     {
@@ -551,16 +552,16 @@
       "title": "«Дизайн со вкусом»: встреча с предметным дизайнером",
       "venue": "Коворкинг",
       "kind": "special",
-      "description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные.",
+      "description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола.",
       "parent_id": "design-taste",
       "year_visible": false,
       "month_visible": true,
       "timezone": "Europe/Moscow",
       "month_theme": "Вино за столом",
-      "planning_status": "editorial_proposal",
+      "planning_status": "planned",
       "booking_status": "not_confirmed",
       "calendar_status": "planned",
-      "public_description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные.",
+      "public_description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола.",
       "venue_id": "coworking",
       "time_anchor": "fixed",
       "display_time": "14:00",
@@ -577,7 +578,7 @@
         "festival"
       ],
       "guest_conditions": [],
-      "date_status": "preliminary",
+      "date_status": "planned",
       "artist_options": []
     },
     {
@@ -601,17 +602,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Открываем розэ"
     },
     {
@@ -635,17 +636,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Открываем розэ"
     },
     {
@@ -669,17 +670,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Открываем розэ"
     },
     {
@@ -703,17 +704,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Открываем розэ"
     },
     {
@@ -737,17 +738,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -771,17 +772,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -805,17 +806,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -839,17 +840,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -873,17 +874,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -907,17 +908,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -941,17 +942,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -975,17 +976,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1009,17 +1010,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1043,17 +1044,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1077,17 +1078,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1111,17 +1112,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1145,17 +1146,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1179,17 +1180,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1213,17 +1214,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1247,17 +1248,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1281,17 +1282,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1315,17 +1316,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1349,17 +1350,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1383,17 +1384,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1417,17 +1418,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1451,17 +1452,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1485,17 +1486,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1519,17 +1520,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1553,17 +1554,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1587,17 +1588,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1621,17 +1622,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном весеннем цикле.",
+      "description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
+      "public_description": "Весенняя выставка современного искусства в Экспо. Вместе с Музеем вина открываем ежегодный цикл из двух больших выставок на юге России.",
       "month_theme": "Вино за столом"
     },
     {
@@ -1655,17 +1656,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -1689,17 +1690,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -1723,17 +1724,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -1757,17 +1758,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -1791,17 +1792,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -1825,17 +1826,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -1859,17 +1860,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -1893,17 +1894,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -1927,17 +1928,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -1961,17 +1962,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -1995,17 +1996,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2029,17 +2030,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2063,17 +2064,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2097,17 +2098,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2131,17 +2132,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2165,17 +2166,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2199,17 +2200,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2233,17 +2234,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2267,17 +2268,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2301,17 +2302,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2335,17 +2336,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2369,17 +2370,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2403,17 +2404,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2437,17 +2438,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2471,17 +2472,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2505,17 +2506,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2539,17 +2540,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2573,17 +2574,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2607,17 +2608,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2641,17 +2642,17 @@
       "categories": [
         "art"
       ],
-      "date_status": "preliminary",
-      "planning_status": "proposal",
-      "calendar_status": "proposed",
+      "date_status": "planned",
+      "planning_status": "planned",
+      "calendar_status": "planned",
       "booking_status": "not_confirmed",
       "month_visible": true,
       "year_visible": false,
       "timezone": "Europe/Moscow",
       "sort_index": 999000,
       "guest_conditions": [],
-      "description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
-      "public_description": "Большая выставка современного искусства в Экспо. Кураторская программа, состав работ и часы посещения согласуются. Показ запланирован в ежегодном осеннем цикле.",
+      "description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
+      "public_description": "Осенняя выставка современного искусства в Экспо. Новая экспозиция в совместной программе Винного города и Музея вина.",
       "month_theme": "Вино и море"
     },
     {
@@ -2684,12 +2685,8 @@
       "timezone": "Europe/Moscow",
       "sort_index": 999100,
       "guest_conditions": [],
-      "description": "11–17 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
-      "public_description": "11–17 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
-      "co_organizers": [
-        "Белый мыс",
-        "HURMA"
-      ],
+      "description": "Национальный конкурс молодых поваров собирает в Винном городе участников из разных регионов. Они представляют свои блюда шефам и рестораторам. Конкурс открывает две недели профессиональных встреч в «Белом мысе» — для поваров и виноделов.",
+      "public_description": "Национальный конкурс молодых поваров собирает в Винном городе участников из разных регионов. Они представляют свои блюда шефам и рестораторам. Конкурс открывает две недели профессиональных встреч в «Белом мысе» — для поваров и виноделов.",
       "official_url": "https://lavryawards.ru/"
     },
     {
@@ -2722,12 +2719,8 @@
       "timezone": "Europe/Moscow",
       "sort_index": 999100,
       "guest_conditions": [],
-      "description": "11–17 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
-      "public_description": "11–17 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
-      "co_organizers": [
-        "Белый мыс",
-        "HURMA"
-      ],
+      "description": "Национальный конкурс молодых поваров собирает в Винном городе участников из разных регионов. Они представляют свои блюда шефам и рестораторам. Конкурс открывает две недели профессиональных встреч в «Белом мысе» — для поваров и виноделов.",
+      "public_description": "Национальный конкурс молодых поваров собирает в Винном городе участников из разных регионов. Они представляют свои блюда шефам и рестораторам. Конкурс открывает две недели профессиональных встреч в «Белом мысе» — для поваров и виноделов.",
       "official_url": "https://lavryawards.ru/"
     },
     {
@@ -2760,12 +2753,8 @@
       "timezone": "Europe/Moscow",
       "sort_index": 999100,
       "guest_conditions": [],
-      "description": "11–17 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
-      "public_description": "11–17 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
-      "co_organizers": [
-        "Белый мыс",
-        "HURMA"
-      ],
+      "description": "Национальный конкурс молодых поваров собирает в Винном городе участников из разных регионов. Они представляют свои блюда шефам и рестораторам. Конкурс открывает две недели профессиональных встреч в «Белом мысе» — для поваров и виноделов.",
+      "public_description": "Национальный конкурс молодых поваров собирает в Винном городе участников из разных регионов. Они представляют свои блюда шефам и рестораторам. Конкурс открывает две недели профессиональных встреч в «Белом мысе» — для поваров и виноделов.",
       "official_url": "https://lavryawards.ru/"
     },
     {
@@ -2798,12 +2787,8 @@
       "timezone": "Europe/Moscow",
       "sort_index": 999100,
       "guest_conditions": [],
-      "description": "11–17 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
-      "public_description": "11–17 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
-      "co_organizers": [
-        "Белый мыс",
-        "HURMA"
-      ],
+      "description": "Национальный конкурс молодых поваров собирает в Винном городе участников из разных регионов. Они представляют свои блюда шефам и рестораторам. Конкурс открывает две недели профессиональных встреч в «Белом мысе» — для поваров и виноделов.",
+      "public_description": "Национальный конкурс молодых поваров собирает в Винном городе участников из разных регионов. Они представляют свои блюда шефам и рестораторам. Конкурс открывает две недели профессиональных встреч в «Белом мысе» — для поваров и виноделов.",
       "official_url": "https://lavryawards.ru/"
     },
     {
@@ -2836,12 +2821,8 @@
       "timezone": "Europe/Moscow",
       "sort_index": 999100,
       "guest_conditions": [],
-      "description": "11–17 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
-      "public_description": "11–17 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
-      "co_organizers": [
-        "Белый мыс",
-        "HURMA"
-      ],
+      "description": "Национальный конкурс молодых поваров собирает в Винном городе участников из разных регионов. Они представляют свои блюда шефам и рестораторам. Конкурс открывает две недели профессиональных встреч в «Белом мысе» — для поваров и виноделов.",
+      "public_description": "Национальный конкурс молодых поваров собирает в Винном городе участников из разных регионов. Они представляют свои блюда шефам и рестораторам. Конкурс открывает две недели профессиональных встреч в «Белом мысе» — для поваров и виноделов.",
       "official_url": "https://lavryawards.ru/"
     },
     {
@@ -2874,12 +2855,8 @@
       "timezone": "Europe/Moscow",
       "sort_index": 999100,
       "guest_conditions": [],
-      "description": "11–17 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
-      "public_description": "11–17 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
-      "co_organizers": [
-        "Белый мыс",
-        "HURMA"
-      ],
+      "description": "Национальный конкурс молодых поваров собирает в Винном городе участников из разных регионов. Они представляют свои блюда шефам и рестораторам. Конкурс открывает две недели профессиональных встреч в «Белом мысе» — для поваров и виноделов.",
+      "public_description": "Национальный конкурс молодых поваров собирает в Винном городе участников из разных регионов. Они представляют свои блюда шефам и рестораторам. Конкурс открывает две недели профессиональных встреч в «Белом мысе» — для поваров и виноделов.",
       "official_url": "https://lavryawards.ru/"
     },
     {
@@ -2912,12 +2889,8 @@
       "timezone": "Europe/Moscow",
       "sort_index": 999100,
       "guest_conditions": [],
-      "description": "11–17 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
-      "public_description": "11–17 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
-      "co_organizers": [
-        "Белый мыс",
-        "HURMA"
-      ],
+      "description": "Национальный конкурс молодых поваров собирает в Винном городе участников из разных регионов. Они представляют свои блюда шефам и рестораторам. Конкурс открывает две недели профессиональных встреч в «Белом мысе» — для поваров и виноделов.",
+      "public_description": "Национальный конкурс молодых поваров собирает в Винном городе участников из разных регионов. Они представляют свои блюда шефам и рестораторам. Конкурс открывает две недели профессиональных встреч в «Белом мысе» — для поваров и виноделов.",
       "official_url": "https://lavryawards.ru/"
     },
     {
@@ -2949,8 +2922,8 @@
       "timezone": "Europe/Moscow",
       "sort_index": 999110,
       "guest_conditions": [],
-      "description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
-      "public_description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "description": "На Масленичной неделе шефы ресторанов Винного города готовят блины по своим рецептам. В воскресенье, 14 марта, приглашаем семьи на обед и общие проводы зимы.",
+      "public_description": "На Масленичной неделе шефы ресторанов Винного города готовят блины по своим рецептам. В воскресенье, 14 марта, приглашаем семьи на обед и общие проводы зимы.",
       "official_url": "https://azbyka.ru/days/2027-03-14"
     },
     {
@@ -2982,8 +2955,8 @@
       "timezone": "Europe/Moscow",
       "sort_index": 999110,
       "guest_conditions": [],
-      "description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
-      "public_description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "description": "На Масленичной неделе шефы ресторанов Винного города готовят блины по своим рецептам. В воскресенье, 14 марта, приглашаем семьи на обед и общие проводы зимы.",
+      "public_description": "На Масленичной неделе шефы ресторанов Винного города готовят блины по своим рецептам. В воскресенье, 14 марта, приглашаем семьи на обед и общие проводы зимы.",
       "official_url": "https://azbyka.ru/days/2027-03-14"
     },
     {
@@ -3015,8 +2988,8 @@
       "timezone": "Europe/Moscow",
       "sort_index": 999110,
       "guest_conditions": [],
-      "description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
-      "public_description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "description": "На Масленичной неделе шефы ресторанов Винного города готовят блины по своим рецептам. В воскресенье, 14 марта, приглашаем семьи на обед и общие проводы зимы.",
+      "public_description": "На Масленичной неделе шефы ресторанов Винного города готовят блины по своим рецептам. В воскресенье, 14 марта, приглашаем семьи на обед и общие проводы зимы.",
       "official_url": "https://azbyka.ru/days/2027-03-14"
     },
     {
@@ -3048,8 +3021,8 @@
       "timezone": "Europe/Moscow",
       "sort_index": 999110,
       "guest_conditions": [],
-      "description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
-      "public_description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "description": "На Масленичной неделе шефы ресторанов Винного города готовят блины по своим рецептам. В воскресенье, 14 марта, приглашаем семьи на обед и общие проводы зимы.",
+      "public_description": "На Масленичной неделе шефы ресторанов Винного города готовят блины по своим рецептам. В воскресенье, 14 марта, приглашаем семьи на обед и общие проводы зимы.",
       "official_url": "https://azbyka.ru/days/2027-03-14"
     },
     {
@@ -3081,8 +3054,8 @@
       "timezone": "Europe/Moscow",
       "sort_index": 999110,
       "guest_conditions": [],
-      "description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
-      "public_description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "description": "На Масленичной неделе шефы ресторанов Винного города готовят блины по своим рецептам. В воскресенье, 14 марта, приглашаем семьи на обед и общие проводы зимы.",
+      "public_description": "На Масленичной неделе шефы ресторанов Винного города готовят блины по своим рецептам. В воскресенье, 14 марта, приглашаем семьи на обед и общие проводы зимы.",
       "official_url": "https://azbyka.ru/days/2027-03-14"
     },
     {
@@ -3114,8 +3087,8 @@
       "timezone": "Europe/Moscow",
       "sort_index": 999110,
       "guest_conditions": [],
-      "description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
-      "public_description": "Масленичная неделя — 8–14 марта. Городская программа уточняется. Главный праздник состоится 14 марта.",
+      "description": "На Масленичной неделе шефы ресторанов Винного города готовят блины по своим рецептам. В воскресенье, 14 марта, приглашаем семьи на обед и общие проводы зимы.",
+      "public_description": "На Масленичной неделе шефы ресторанов Винного города готовят блины по своим рецептам. В воскресенье, 14 марта, приглашаем семьи на обед и общие проводы зимы.",
       "official_url": "https://azbyka.ru/days/2027-03-14"
     },
     {
@@ -3148,8 +3121,8 @@
       "timezone": "Europe/Moscow",
       "sort_index": 999110,
       "guest_conditions": [],
-      "description": "Главный городской праздник Масленицы — 14 марта. Формат, время и площадки программы уточняются.",
-      "public_description": "Главный городской праздник Масленицы — 14 марта. Формат, время и площадки программы уточняются.",
+      "description": "На Масленичной неделе шефы ресторанов Винного города готовят блины по своим рецептам. В воскресенье, 14 марта, приглашаем семьи на обед и общие проводы зимы.",
+      "public_description": "На Масленичной неделе шефы ресторанов Винного города готовят блины по своим рецептам. В воскресенье, 14 марта, приглашаем семьи на обед и общие проводы зимы.",
       "official_url": "https://azbyka.ru/days/2027-03-14"
     }
   ],
@@ -3275,7 +3248,7 @@
         "Экспо",
         "Коворкинг"
       ],
-      "description": "Посуда, стекло, сервировка и встречи с предметными дизайнерами и ресторанной командой. Предварительно 3–4 апреля.",
+      "description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола.",
       "status": "planned",
       "year_visible": true,
       "event_ids": [
@@ -3295,7 +3268,7 @@
         "festival"
       ],
       "is_festival": true,
-      "date_status": "preliminary"
+      "date_status": "planned"
     },
     {
       "id": "cabaret-season",
@@ -3363,9 +3336,9 @@
       "venue_ids": [
         "expo"
       ],
-      "description": "Большая выставка современного искусства. Месячный показ в Экспо. Ежегодный цикл: апрель и ноябрь. Кураторская программа, состав работ и точные часы посещения согласуются.",
-      "date_status": "preliminary",
-      "status": "proposed",
+      "description": "При участии Музея вина открываем в Экспо первую из двух ежегодных выставок. Наша цель — сделать её главной выставкой современного искусства на юге России, ради которой в Геленджик будут приезжать из других городов. В последние выходные марта открытие можно совместить с камерным концертом «Артист крупным планом».",
+      "date_status": "planned",
+      "status": "planned",
       "year_visible": true,
       "event_ids": [
         "exhibition-summer-2027-06-18",
@@ -3416,9 +3389,9 @@
       "venue_ids": [
         "expo"
       ],
-      "description": "Большая выставка современного искусства. Месячный показ в Экспо. Ежегодный цикл: апрель и ноябрь. Кураторская программа, состав работ и точные часы посещения согласуются.",
-      "date_status": "preliminary",
-      "status": "proposed",
+      "description": "При участии Музея вина представляем в Экспо новую экспозицию. Ноябрьская выставка даёт повод вернуться в «Белый мыс» тем, кто побывал здесь весной. В праздничные выходные поездку можно дополнить ужином на рыбном фестивале и концертом «Синематики».",
+      "date_status": "planned",
+      "status": "planned",
       "year_visible": true,
       "event_ids": [
         "exhibition-winter-2027-12-17",
@@ -3468,7 +3441,7 @@
       "venue_ids": [
         "venue-6fe31fd728"
       ],
-      "description": "11–17 октября — национальный гастрономический конкурс «Лавры». Совместный проект «Белого мыса» и HURMA. Крупное общегородское событие для молодых поваров. Площадки и расписание конкурсной программы уточняются.",
+      "description": "Национальный конкурс молодых поваров собирает в Винном городе участников из разных регионов. Они представляют свои блюда шефам и рестораторам. Конкурс открывает две недели профессиональных встреч в «Белом мысе» — для поваров и виноделов.",
       "status": "planned",
       "year_visible": true,
       "event_ids": [
@@ -3487,10 +3460,6 @@
       ],
       "is_festival": false,
       "first_start_label": "По программе конкурса",
-      "co_organizers": [
-        "Белый мыс",
-        "HURMA"
-      ],
       "official_url": "https://lavryawards.ru/"
     },
     {
@@ -3504,7 +3473,7 @@
       "venue_ids": [
         "venue-6fe31fd728"
       ],
-      "description": "Масленичная неделя 8–14 марта. Главный городской праздник — 14 марта. Расписание и площадки уточняются.",
+      "description": "На Масленичной неделе шефы ресторанов Винного города готовят блины по своим рецептам. В воскресенье, 14 марта, приглашаем семьи на обед и общие проводы зимы.",
       "status": "planned",
       "year_visible": true,
       "event_ids": [
@@ -3534,7 +3503,7 @@
       "venue_ids": [
         "venue-6fe31fd728"
       ],
-      "description": "Главный городской праздник Масленицы — 14 марта. Формат, время и площадки программы уточняются.",
+      "description": "На Масленичной неделе шефы ресторанов Винного города готовят блины по своим рецептам. В воскресенье, 14 марта, приглашаем семьи на обед и общие проводы зимы.",
       "status": "planned",
       "year_visible": true,
       "event_ids": [
@@ -3549,7 +3518,7 @@
     }
   ],
   "expertProgrammeVisible": false,
-  "updatedLabel": "Обновлено 11 декабря",
+  "updatedLabel": "Обновлено 18 декабря",
   "eventOverrides": {
     "w27-checked-0220-0044": {
       "venue": "Экспо",
@@ -3578,87 +3547,93 @@
     "w27-checked-0312-0084": {
       "date": "2027-04-09",
       "month_theme": "Вино за столом",
-      "date_status": "preliminary",
+      "date_status": "planned",
       "starts_at": "2027-04-09T18:00:00+03:00",
-      "description": "Эвент-холл. Открытие самостоятельного фестиваля российских сыроваров. Знакомство с участниками, дегустации и покупки у производителей. Рестораны дополняют фестиваль специальными блюдами. Состав сыроваров и названия хозяйств объявляются после подтверждения. Фестиваль сыра проводится совместно с HURMA. Предварительные даты: 9–11 апреля.",
-      "public_description": "Эвент-холл. Открытие самостоятельного фестиваля российских сыроваров. Знакомство с участниками, дегустации и покупки у производителей. Рестораны дополняют фестиваль специальными блюдами. Состав сыроваров и названия хозяйств объявляются после подтверждения. Фестиваль сыра проводится совместно с HURMA. Предварительные даты: 9–11 апреля.",
+      "description": "Эвент-холл. Открытие самостоятельного фестиваля российских сыроваров. Знакомство с участниками, дегустации и покупки у производителей. Рестораны дополняют фестиваль специальными блюдами.",
+      "public_description": "Эвент-холл. Открытие самостоятельного фестиваля российских сыроваров. Знакомство с участниками, дегустации и покупки у производителей. Рестораны дополняют фестиваль специальными блюдами.",
       "sort_index": 129.75,
       "categories": [
         "city",
         "festival",
         "gastro"
-      ]
+      ],
+      "planning_status": "planned"
     },
     "w27-checked-0312-0085": {
       "date": "2027-04-09",
       "month_theme": "Вино за столом",
-      "date_status": "preliminary",
+      "date_status": "planned",
       "starts_at": "2027-04-09T19:00:00+03:00",
-      "description": "Гость недельной резиденции представляет хозяйство, территорию и вина. Тема встречи: «вино и сыр». Пятничная и субботняя встречи относятся к одному виноделу; следующую неделю представляет новое хозяйство. Фестиваль сыра проводится совместно с HURMA. Предварительные даты: 9–11 апреля.",
-      "public_description": "Гость недельной резиденции представляет хозяйство, территорию и вина. Тема встречи: «вино и сыр». Пятничная и субботняя встречи относятся к одному виноделу; следующую неделю представляет новое хозяйство. Фестиваль сыра проводится совместно с HURMA. Предварительные даты: 9–11 апреля.",
+      "description": "Гость недельной резиденции представляет хозяйство, территорию и вина. Тема встречи: «вино и сыр». Пятничная и субботняя встречи относятся к одному виноделу; следующую неделю представляет новое хозяйство.",
+      "public_description": "Гость недельной резиденции представляет хозяйство, территорию и вина. Тема встречи: «вино и сыр». Пятничная и субботняя встречи относятся к одному виноделу; следующую неделю представляет новое хозяйство.",
       "sort_index": 129.75,
       "categories": [
         "wine",
         "festival",
         "gastro"
-      ]
+      ],
+      "planning_status": "planned"
     },
     "w27-checked-0313-0088": {
       "date": "2027-04-10",
       "month_theme": "Вино за столом",
-      "date_status": "preliminary",
+      "date_status": "planned",
       "starts_at": "2027-04-10T12:00:00+03:00",
-      "description": "Эвент-холл. Основной день фестиваля: сырный маркет, знакомство с производителями и дегустации. Встречи с сыроваром и виноделом проходят в энотеке в разные часы: 14:00 и 16:00. Фестиваль сыра проводится совместно с HURMA. Предварительные даты: 9–11 апреля.",
-      "public_description": "Эвент-холл. Основной день фестиваля: сырный маркет, знакомство с производителями и дегустации. Встречи с сыроваром и виноделом проходят в энотеке в разные часы: 14:00 и 16:00. Фестиваль сыра проводится совместно с HURMA. Предварительные даты: 9–11 апреля.",
+      "description": "Эвент-холл. Основной день фестиваля: сырный маркет, знакомство с производителями и дегустации. Встречи с сыроваром и виноделом проходят в энотеке в разные часы: 14:00 и 16:00.",
+      "public_description": "Эвент-холл. Основной день фестиваля: сырный маркет, знакомство с производителями и дегустации. Встречи с сыроваром и виноделом проходят в энотеке в разные часы: 14:00 и 16:00.",
       "sort_index": 132.75,
       "categories": [
         "city",
         "festival",
         "gastro"
-      ]
+      ],
+      "planning_status": "planned"
     },
     "w27-checked-0313-0089": {
       "date": "2027-04-10",
       "month_theme": "Вино за столом",
-      "date_status": "preliminary",
+      "date_status": "planned",
       "starts_at": "2027-04-10T14:00:00+03:00",
       "ends_at": "2027-04-10T15:00:00+03:00",
-      "description": "Энотека. Разговор с участником Фестиваля сыра: чем отличаются виды сыра, как его хранить и подавать. Понятные примеры и ответы на вопросы. Встреча проходит 14:00–15:00. Фестиваль сыра проводится совместно с HURMA. Предварительные даты: 9–11 апреля.",
-      "public_description": "Энотека. Разговор с участником Фестиваля сыра: чем отличаются виды сыра, как его хранить и подавать. Понятные примеры и ответы на вопросы. Встреча проходит 14:00–15:00. Фестиваль сыра проводится совместно с HURMA. Предварительные даты: 9–11 апреля.",
+      "description": "Энотека. Разговор с участником Фестиваля сыра: чем отличаются виды сыра, как его хранить и подавать. Понятные примеры и ответы на вопросы. Встреча проходит 14:00–15:00.",
+      "public_description": "Энотека. Разговор с участником Фестиваля сыра: чем отличаются виды сыра, как его хранить и подавать. Понятные примеры и ответы на вопросы. Встреча проходит 14:00–15:00.",
       "sort_index": 132.75,
       "categories": [
         "wine",
         "festival",
         "gastro"
-      ]
+      ],
+      "planning_status": "planned"
     },
     "w27-checked-0313-0090": {
       "date": "2027-04-10",
       "month_theme": "Вино за столом",
-      "date_status": "preliminary",
+      "date_status": "planned",
       "starts_at": "2027-04-10T16:00:00+03:00",
-      "description": "Гость недельной резиденции представляет хозяйство, территорию и вина. Тема встречи: «подбираем вино к сыру». Пятничная и субботняя встречи относятся к одному виноделу; следующую неделю представляет новое хозяйство. Фестиваль сыра проводится совместно с HURMA. Предварительные даты: 9–11 апреля.",
-      "public_description": "Гость недельной резиденции представляет хозяйство, территорию и вина. Тема встречи: «подбираем вино к сыру». Пятничная и субботняя встречи относятся к одному виноделу; следующую неделю представляет новое хозяйство. Фестиваль сыра проводится совместно с HURMA. Предварительные даты: 9–11 апреля.",
+      "description": "Гость недельной резиденции представляет хозяйство, территорию и вина. Тема встречи: «подбираем вино к сыру». Пятничная и субботняя встречи относятся к одному виноделу; следующую неделю представляет новое хозяйство.",
+      "public_description": "Гость недельной резиденции представляет хозяйство, территорию и вина. Тема встречи: «подбираем вино к сыру». Пятничная и субботняя встречи относятся к одному виноделу; следующую неделю представляет новое хозяйство.",
       "sort_index": 132.75,
       "categories": [
         "wine",
         "festival",
         "gastro"
-      ]
+      ],
+      "planning_status": "planned"
     },
     "w27-checked-0314-0092": {
       "date": "2027-04-11",
       "month_theme": "Вино за столом",
-      "date_status": "preliminary",
+      "date_status": "planned",
       "starts_at": "2027-04-11T12:00:00+03:00",
-      "description": "Эвент-холл. Сырный маркет, финальные дегустации и встречи с производителями. Завершаем фестиваль днём, оставляя гостям время на дорогу. Фестиваль сыра проводится совместно с HURMA. Предварительные даты: 9–11 апреля.",
-      "public_description": "Эвент-холл. Сырный маркет, финальные дегустации и встречи с производителями. Завершаем фестиваль днём, оставляя гостям время на дорогу. Фестиваль сыра проводится совместно с HURMA. Предварительные даты: 9–11 апреля.",
+      "description": "Эвент-холл. Сырный маркет, финальные дегустации и встречи с производителями. Завершаем фестиваль днём, оставляя гостям время на дорогу.",
+      "public_description": "Эвент-холл. Сырный маркет, финальные дегустации и встречи с производителями. Завершаем фестиваль днём, оставляя гостям время на дорогу.",
       "sort_index": 135.75,
       "categories": [
         "city",
         "festival",
         "gastro"
-      ]
+      ],
+      "planning_status": "planned"
     },
     "w27-checked-0604-0335": {
       "year_event_ids": [
@@ -4350,13 +4325,13 @@
     },
     "w27-checked-0416-0140": {
       "title": "Концерт приглашённого коллектива",
-      "description": "Концерт приглашённого музыкального коллектива. Состав и программа согласуются.",
-      "public_description": "Концерт приглашённого музыкального коллектива. Состав и программа согласуются."
+      "description": "Концерт приглашённого коллектива открывает выходные в Винном городе. На следующий день в «Этюдах» пройдёт первый ужин «Золотой дюжины».",
+      "public_description": "Концерт приглашённого коллектива открывает выходные в Винном городе. На следующий день в «Этюдах» пройдёт первый ужин «Золотой дюжины»."
     },
     "w27-0815-0485": {
       "title": "Концерт приглашённого коллектива",
-      "description": "Концерт приглашённого музыкального коллектива. Состав и программа согласуются.",
-      "public_description": "Концерт приглашённого музыкального коллектива. Состав и программа согласуются."
+      "description": "Воскресный концерт приглашённого коллектива в Эвент-холле завершает музыкальные выходные. В субботу в Центральном баре проходит «Южный маршрут» с живым фанком и диджеями.",
+      "public_description": "Воскресный концерт приглашённого коллектива в Эвент-холле завершает музыкальные выходные. В субботу в Центральном баре проходит «Южный маршрут» с живым фанком и диджеями."
     },
     "w27-checked-0614-0398": {
       "title": "Завершение праздничного уикенда",
@@ -4435,32 +4410,32 @@
       "month_theme": "Открываем розэ",
       "starts_at": "2027-03-06T12:00:00+03:00",
       "sort_index": 1,
-      "description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные.",
-      "public_description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные."
+      "description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола.",
+      "public_description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола."
     },
     "design-taste-2027-04-03-talk": {
       "date": "2027-03-06",
       "month_theme": "Открываем розэ",
       "starts_at": "2027-03-06T14:00:00+03:00",
       "sort_index": 2,
-      "description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные.",
-      "public_description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные."
+      "description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола.",
+      "public_description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола."
     },
     "design-taste-2027-04-04-market": {
       "date": "2027-03-07",
       "month_theme": "Открываем розэ",
       "starts_at": "2027-03-07T12:00:00+03:00",
       "sort_index": 0,
-      "description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные.",
-      "public_description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные."
+      "description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола.",
+      "public_description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола."
     },
     "design-taste-2027-04-04-talk": {
       "date": "2027-03-07",
       "month_theme": "Открываем розэ",
       "starts_at": "2027-03-07T14:00:00+03:00",
       "sort_index": 2,
-      "description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные.",
-      "public_description": "Предметный дизайн для стола: посуда, стекло и сервировка, встречи с авторами и ресторанной командой. Даты и участники программы предварительные."
+      "description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола.",
+      "public_description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола."
     },
     "w27-checked-0313-0087": {
       "sort_index": 0
@@ -4540,6 +4515,31 @@
       ],
       "time_blocks": [],
       "artist_options": []
+    },
+    "w27-checked-0213-0034": {
+      "public_description": "В День всех влюблённых оркестр «Синематика» и приглашённый вокалист исполнят музыку из фильмов о любви. Билеты на концерт и приглашение на ужин можно подарить как один вечер для двоих.",
+      "description": "В День всех влюблённых оркестр «Синематика» и приглашённый вокалист исполнят музыку из фильмов о любви. Билеты на концерт и приглашение на ужин можно подарить как один вечер для двоих.",
+      "date": "2027-02-14",
+      "start_time": "20:00",
+      "display_time": "20:00",
+      "starts_at": "2027-02-14T20:00:00+03:00"
+    },
+    "w27-0903-0486": {
+      "public_description": "Дневная выставка у ресторана «Этюды». Встречи с художниками и мастерская проходят в коворкинге.",
+      "description": "Дневная выставка у ресторана «Этюды». Встречи с художниками и мастерская проходят в коворкинге."
+    },
+    "w27-0904-0487": {
+      "public_description": "Дневная выставка у ресторана «Этюды». Встречи с художниками и мастерская проходят в коворкинге.",
+      "description": "Дневная выставка у ресторана «Этюды». Встречи с художниками и мастерская проходят в коворкинге."
+    },
+    "w27-0905-0488": {
+      "public_description": "Дневная выставка у ресторана «Этюды». Встречи с художниками и мастерская проходят в коворкинге.",
+      "description": "Дневная выставка у ресторана «Этюды». Встречи с художниками и мастерская проходят в коворкинге."
+    },
+    "w27-checked-0222-0053": {
+      "public_description": "Живая музыка: гитара, вокал и перкуссия. 3 блока по 30 минут, между ними 2 перерыва по 15 минут.",
+      "description": "Живая музыка: гитара, вокал и перкуссия. 3 блока по 30 минут, между ними 2 перерыва по 15 минут.",
+      "title": "«Огонь и Вино»: праздничный вечер"
     }
   },
   "yearOverrides": {
@@ -4551,13 +4551,14 @@
       "venue_ids": [
         "expo",
         "kerman-kebab"
-      ]
+      ],
+      "description": "Ко Дню защитника Отечества в Экспо открываем мастерские для мужчин, которым интересно работать руками. На примере бочки, винной пробки и бокала знакомимся с ремёслами, связанными с виноделием. Участники смогут сделать вещь под руководством мастера. Ресторан «Керман-кебаб» готовит к празднику ужин «Огонь и Вино»."
     },
     "cheese": {
       "start_date": "2027-04-09",
       "end_date": "2027-04-11",
-      "date_status": "preliminary",
-      "description": "Фестиваль сыра совместно с HURMA: сырный маркет, дегустации, встречи с сыроварами и виноделами. Предварительные даты: 9–11 апреля. Участие производителей согласуется.",
+      "date_status": "planned",
+      "description": "В выходные с 9 по 11 апреля российские сыровары представляют свои сыры на маркете. На дегустациях в энотеке вместе с виноделами подбираем к ним вино. В ресторанах «Белого мыса» можно попробовать блюда с сырами участников.",
       "categories": [
         "city",
         "festival",
@@ -4567,11 +4568,11 @@
     },
     "cinematica-spring": {
       "title": "Концерт приглашённого коллектива",
-      "description": "Концерт приглашённого музыкального коллектива. Состав и программа согласуются."
+      "description": "Концерт приглашённого коллектива открывает выходные в Винном городе. На следующий день в «Этюдах» пройдёт первый ужин «Золотой дюжины»."
     },
     "cinematica-summer": {
       "title": "Концерт приглашённого коллектива",
-      "description": "Концерт приглашённого музыкального коллектива. Состав и программа согласуются."
+      "description": "Воскресный концерт приглашённого коллектива в Эвент-холле завершает музыкальные выходные. В субботу в Центральном баре проходит «Южный маршрут» с живым фанком и диджеями."
     },
     "russia-day": {
       "title": "Завершение праздничного уикенда",
@@ -4584,7 +4585,8 @@
         "festival",
         "business"
       ],
-      "expo_confirmation": "required"
+      "expo_confirmation": "required",
+      "description": "В рамках Винной недели производители представляют свои хозяйства публике и встречаются с коллегами и деловыми партнёрами. Для трёхдневной программы форума рассматриваем Экспо."
     },
     "wineweek": {
       "categories": [
@@ -4594,7 +4596,8 @@
         "expert",
         "business"
       ],
-      "expo_confirmation": "required"
+      "expo_confirmation": "required",
+      "description": "В октябре в Винный город приезжают сразу несколько хозяйств. На встречах с виноделами можно сравнить их вина, а в ресторанах попробовать их с блюдами из специальных меню. В программу недели входят Винный форум и премия «Винный Оскар»."
     },
     "anchovy": {
       "categories": [
@@ -4602,13 +4605,14 @@
         "festival",
         "music",
         "gastro"
-      ]
+      ],
+      "description": "Рыбный фестиваль на ноябрьские праздники. Шефы ресторанов Винного города представят блюда из рыбы и морепродуктов. В эти же выходные в Экспо проходит осенняя выставка современного искусства, а в Эвент-холле выступает «Синематика»."
     },
     "design-taste": {
       "start_date": "2027-03-06",
       "end_date": "2027-03-07",
-      "date_status": "preliminary",
-      "description": "Предметный дизайн для стола: посуда, стекло и сервировка. Маркет и встречи с авторами и ресторанной командой. Предварительно 6–7 марта, в праздничные выходные перед 8 марта."
+      "date_status": "planned",
+      "description": "На маркете «Дизайн со вкусом» авторы посуды и стекла вместе с ресторанной командой показывают варианты сервировки праздничного стола."
     },
     "march8": {
       "title": "Праздничный концерт к 8 марта",
@@ -4640,19 +4644,19 @@
       "participating_units": [
         "museum"
       ],
-      "description": "Терруар. Смотреть и пробовать. При участии Музея вина."
+      "description": "Кинофестиваль о вине и культуре виноделия. В документальных фильмах знакомимся с виноделами и их семьями. В художественном кино видим вино как часть красивого образа жизни, от путешествий по винным регионам до ужина с друзьями. Показы дополняют встречи с авторами, дегустация и ужин с виноделом. При участии Музея вина."
     },
     "exhibition-summer": {
       "participating_units": [
         "museum"
       ],
-      "description": "Большая выставка современного искусства. Месячный показ в Экспо. Ежегодный цикл: апрель и ноябрь. Кураторская программа, состав работ и точные часы посещения согласуются. При участии Музея вина."
+      "description": "При участии Музея вина открываем в Экспо первую из двух ежегодных выставок. Наша цель — сделать её главной выставкой современного искусства на юге России, ради которой в Геленджик будут приезжать из других городов. В последние выходные марта открытие можно совместить с камерным концертом «Артист крупным планом»."
     },
     "exhibition-winter": {
       "participating_units": [
         "museum"
       ],
-      "description": "Большая выставка современного искусства. Месячный показ в Экспо. Ежегодный цикл: апрель и ноябрь. Кураторская программа, состав работ и точные часы посещения согласуются. При участии Музея вина."
+      "description": "При участии Музея вина представляем в Экспо новую экспозицию. Ноябрьская выставка даёт повод вернуться в «Белый мыс» тем, кто побывал здесь весной. В праздничные выходные поездку можно дополнить ужином на рыбном фестивале и концертом «Синематики»."
     },
     "jazz-feb": {
       "title": "Мужской стендап-вечер",
@@ -4661,6 +4665,70 @@
         "art",
         "city"
       ]
+    },
+    "rose": {
+      "description": "Первые праздничные выходные весны посвящаем розовым винам и цветам. В энотеке можно сравнить вина из разных регионов, а в ресторанах попробовать блюда, которые подбирали вместе шефы и сомелье. К букету можно добавить приглашение на ужин или концерт.",
+      "title": "Розовый уикенд"
+    },
+    "love-frame": {
+      "description": "Выходные для двоих ко Дню всех влюблённых. В программе — кинопоказы, фотографии для пар, ужины в ресторанах и концерт оркестра «Синематика» 14 февраля."
+    },
+    "cinematica-winter": {
+      "description": "В День всех влюблённых оркестр «Синематика» и приглашённый вокалист исполнят музыку из фильмов о любви. Билеты на концерт и приглашение на ужин можно подарить как один вечер для двоих.",
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-14",
+      "first_start_label": "20:00"
+    },
+    "height": {
+      "description": "В последние выходные августа бар на крыше «Амбассадора» проводит собственную вечеринку на закате. Летний день на пляже можно завершить музыкой и танцами на крыше."
+    },
+    "south-table": {
+      "description": "Местные и приглашённые шефы показывают, как по-разному можно готовить из южных продуктов. К фестивальным меню добавятся встреча с семейной винодельней и авторский ужин в «Амбассадоре»."
+    },
+    "etudes-art": {
+      "description": "В первые выходные сентября ресторан «Этюды» и музей открывают выставку на улице. В коворкинге можно познакомиться с авторами работ и принять участие в мастерской."
+    },
+    "golden-dozen": {
+      "description": "Девять дней в ресторанах Винного города действуют меню, которые шефы и сомелье составили вместе. За тремя авторскими ужинами в «Этюдах», «Керман-кебабе» и «Амбассадоре» можно узнать, как выбор вина повлиял на рецепт блюда. В эти же дни в Экспо идёт весенняя выставка современного искусства."
+    },
+    "mayovka": {
+      "description": "На майских праздниках представляем джазовый оркестр Винного города и открываем сезон камерной музыки на Ротонде. На вторые майские выходные оркестр готовит семейную программу «Мелодии поколений» и отдельный концерт ко Дню Победы."
+    },
+    "shtil": {
+      "description": "В середине мая «Чайка кричала» собирает любителей активного отдыха у моря. В программе выходных — встреча с тренером, пробежка с городским клубом, растяжка, кофе и танцы. В ресторане к этим дням готовят особый обед."
+    },
+    "city-birthday": {
+      "description": "День рождения посвящаем людям, которые создают Винный город. У команд ресторанов, музея и городских площадок свои костюмы и флаги для Южного карнавала. В эти выходные можно познакомиться с городскими клубами, увидеть «Фотоальбом города» и побывать на праздничных концертах."
+    },
+    "white-sail": {
+      "description": "В последние выходные июня знакомим гостей пляжа с парусным спортом. Яхтсмены расскажут о жизни на борту и работе экипажа. На берегу в эти дни звучит музыка, а рестораны представляют кухню побережья."
+    },
+    "italian-sunday": {
+      "description": "В «Лозе и Лазанье» собираем семьи на долгий воскресный обед. Итальянским традициям посвящены мастерская пасты и концерт на площади. Накануне в амфитеатре выступают джазовые музыканты."
+    },
+    "resonance": {
+      "description": "В июле на сцене «Волна» встречаются молодые группы, которые пишут и исполняют собственную музыку. За выходные можно услышать музыкантов из разных джазовых клубов и оркестр Винного города."
+    },
+    "bar-7": {
+      "description": "Музыкальные выходные в середине июля объединяют два формата. В субботу московская команда проводит авторскую вечеринку в Центральном баре. В воскресенье на камерном концерте «Артист крупным планом» можно пообщаться с автором песен."
+    },
+    "paradiz-festival": {
+      "description": "На празднике «Парадиза» виноделы и шеф показывают, как подбирать игристые вина к разным блюдам. За выходные можно побывать на дегустациях, попробовать фестивальное меню и послушать два концерта в амфитеатре. Регулярные клубные вечера ресторана проходят отдельно."
+    },
+    "bar-8": {
+      "description": "Субботнюю вечеринку «Южный маршрут» в Центральном баре готовит московская команда с живым составом и диджеями. В воскресенье музыкальные выходные продолжит гастрольный концерт в Эвент-холле."
+    },
+    "velvet": {
+      "description": "В бархатный сезон на два дня собираем у моря взрослую публику, которая любит джаз и танцы. В амфитеатре выступят оркестр Винного города и вокальный коллектив. На пляже, крыше «Амбассадора» и в Центральном баре продолжаются летние музыкальные вечера."
+    },
+    "award": {
+      "description": "В день закрытия Винного форума отмечаем людей и команды за вклад в российское виноделие. На церемонии расскажем о работе лауреатов. Участники форума смогут лично поздравить их на гала-ужине в «Амбассадоре»."
+    },
+    "blacksea": {
+      "description": "К Международному дню Чёрного моря 31 октября посвящаем выходные культуре побережья. Музей вина и рестораны готовят встречи и специальные меню. Главное музыкальное событие — «Ночь Чёрного моря» в Эвент-холле."
+    },
+    "cinematica-autumn": {
+      "description": "На ноябрьских каникулах оркестр «Синематика» исполняет музыку мирового кино. В эти выходные в «Белом мысе» также проходят осенняя выставка современного искусства и фестиваль «Серебряная ставрида»."
     }
   },
   "planningWindows": [
@@ -5006,12 +5074,14 @@
   "brandedAdditions": [
     "rose",
     "lavry",
-    "maslenitsa"
+    "exhibition-summer",
+    "exhibition-winter"
   ],
   "brandedRemovals": [
     "city-reads",
     "golitsyn",
-    "barin"
+    "barin",
+    "maslenitsa"
   ],
   "abstractArtistNames": true,
   "expoReservations": [
@@ -5164,7 +5234,7 @@
       "title": "Национальный гастрономический конкурс «Лавры»",
       "scope": "shared_city_programme",
       "blocks_business_windows": true,
-      "reason": "Приоритет общегородской программы «Лавры» совместно с HURMA; площадки уточняются. 14–17 октября пересекаются с предварительной подготовкой Винного форума в Экспо: согласовать независимую работу залов и команд. Резерв общей команды не является бронированием Экспо."
+      "reason": "Приоритет общегородской программы «Лавры»; площадки уточняются. 14–17 октября пересекаются с предварительной подготовкой Винного форума в Экспо: согласовать независимую работу залов и команд. Резерв общей команды не является бронированием Экспо."
     },
     {
       "id": "maslenitsa-city-reserve",

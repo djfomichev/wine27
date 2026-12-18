@@ -9,7 +9,7 @@ for(const [id,a,b,count]of seasons){
  const y=D.year_events.find(e=>e.id===id),events=D.events.filter(e=>e.parent_id===id).sort((a,b)=>a.date.localeCompare(b.date));
  assert.equal(y.start_date,a);assert.equal(y.end_date,b);assert.equal(events.length,count);
  assert.deepEqual(events.map(e=>e.date),dates(a,b));assert.equal(events.filter(e=>e.kind==='exhibition_opening').length,1);
- assert.equal(events[0].kind,'exhibition_opening');assert(events.every(e=>e.venue==='Экспо'&&e.date_status==='preliminary'));
+ assert.equal(events[0].kind,'exhibition_opening');assert(events.every(e=>e.venue==='Экспо'&&e.date_status==='planned'&&e.booking_status==='not_confirmed'));
  assert.deepEqual([...y.event_ids].sort(),events.map(e=>e.id).sort());
  assert.equal(D.display_periods[id].start,a);assert.equal(D.display_periods[id].end,b);
 }
@@ -35,7 +35,7 @@ if(fs.existsSync(snapshot)){const before={window:{}};vm.runInNewContext(fs.readF
 const resourceOverlap=[...cityReserved].filter(d=>reserved.has(d)).sort();
 const documentedOverlap=new Set((C.coordinationWindows||[]).flatMap(w=>dates(w.start_date,w.end_date)));assert.deepEqual([...documentedOverlap].sort(),resourceOverlap,'Every shared-team overlap must be explicitly flagged for coordination');
 for(const w of C.coordinationWindows||[]){assert.equal(w.status,'requires_coordination');for(const date of dates(w.start_date,w.end_date)){assert(reserved.has(date)&&cityReserved.has(date));assert(!sale.has(date));}}
-const report={date:'2026-12-11',allDays:365,datedEntries:D.events.length,yearEvents:D.year_events.length,
+const report={date:'2026-12-18',allDays:365,datedEntries:D.events.length,yearEvents:D.year_events.length,
  businessWindows:C.planningWindows.length,availableForBusinessPlanningDays:sale.size,
  expoProgrammeAndTechnicalReserveDays:reserved.size,sharedCityProgrammeDays:cityReserved.size,
  actualExpoEntries:occupancy.size,directExpoConflicts:0,sharedCityAndExpoPreparationOverlap:resourceOverlap,coordinationRequired:C.coordinationWindows||[],unexplainedGaps:uncovered,
