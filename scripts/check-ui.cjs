@@ -68,3 +68,16 @@ const rose=A.allYears.find(e=>e.id==='rose');assert.equal(rose.title,'Розов
 const cin=byId.get('w27-checked-0213-0034');assert.equal(cin.date,'2027-02-14');assert.equal(cin.start_time,'20:00');assert.equal(cin.starts_at,'2027-02-14T20:00:00+03:00');assert.equal(A.allYears.find(e=>e.id==='cinematica-winter').start_date,cin.date);assert(!A.eventsOn('2027-02-13').some(e=>e.id===cin.id));
 assert.equal(select(['brand']).filter(k=>byId.get(k).parent_id?.startsWith('exhibition-')).length,61);
 assert(!select(['brand']).some(k=>k.startsWith('maslenitsa-')));
+
+// The public programme and the owner's calendar share stable venue and programme IDs.
+{
+ const data=ctx.window.CALENDAR_DATA;
+ const ny=data.year_events.find(e=>e.id==='newyear-jan'), main=byId.get('w27-checked-0101-0020');
+ assert.equal(ny.end_date,'2027-01-09');assert.equal(main.date_range_end,ny.end_date);
+ for(const item of [ny,main]){assert(item.title.includes('С наступающим будущим!'));assert(item.description.includes('В Экспо работает новогодняя ярмарка') && item.description.includes('в Малом атриуме проходят мастер-классы'))}
+ assert.equal(data.year_events.find(e=>e.id==='newyear-dec').end_date,'2028-01-08');
+ assert.equal(data.venues.find(v=>v.id==='ambassador').name,'Ресторан «Клуб 45»');
+ assert(data.venues.find(v=>v.id==='rooftop').name.includes('«Клуб 45»'));
+ assert(!/амбасс?адор[аеу]?»/i.test(JSON.stringify(data)));
+ assert(data.events.filter(e=>['ambassador','rooftop'].includes(e.venue_id)).every(e=>e.venue.includes('«Клуб 45»')&&A.unitsFor(e).includes('fb')));
+}
