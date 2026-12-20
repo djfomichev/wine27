@@ -92,3 +92,20 @@ assert.deepEqual([...A.allEvents.filter(x=>x.date.startsWith('2027-01')).map(x=>
 assert(!A.isBusiness(A.allYears.find(e=>e.id==='wineweek')));
 assert(!/весенн(яя|ей|юю) выставк|осенн(яя|ей|юю) выставк|в рамках Винной недели|Cosmoscow/i.test(source));
 for(const row of A.allEvents.filter(e=>/главные имена Винной недели/i.test(e.title)))assert(row.date>='2027-10-04'&&row.date<='2027-10-10');
+
+// Check the dates inside public copy independently of a programme's planning window.
+{
+ const item = id => A.source.year_events.find(e=>e.id===id);
+ const summer=item('exhibition-summer'), birthday=item('city-birthday');
+ assert.deepEqual([birthday.start_date,birthday.end_date],['2027-06-12','2027-06-13']);
+ for (const x of [summer,byId.get(summer.event_ids[0])]) {
+  assert(x.description.includes('днём рождения Винного города 12–13 июня'));
+ }
+ assert(byId.get('w27-checked-0614-0400').title.includes('Семейный концерт'));
+ assert(!byId.get('w27-0725-0481').description.includes('24 июля'));
+ const season=item('cabaret-season'), supp=season.event_ids.map(k=>byId.get(k));
+ assert.equal(season.start_date,'2027-06-01');assert.equal(season.end_date,'2027-09-30');
+ assert.equal(supp.length,34);assert.equal(new Set(supp.map(e=>e.date)).size,34);
+ assert(supp.every(e=>e.kind==='cabaret' && e.date>=season.start_date && e.date<=season.end_date));
+ assert.equal(supp[0].date,'2027-06-04');assert.equal(supp.at(-1).date,'2027-09-25');
+}

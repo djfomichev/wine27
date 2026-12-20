@@ -35,7 +35,7 @@ if(fs.existsSync(snapshot)){const before={window:{}};vm.runInNewContext(fs.readF
 const resourceOverlap=[...cityReserved].filter(d=>reserved.has(d)).sort();
 const documentedOverlap=new Set((C.coordinationWindows||[]).flatMap(w=>dates(w.start_date,w.end_date)));assert.deepEqual([...documentedOverlap].sort(),resourceOverlap,'Every shared-team overlap must be explicitly flagged for coordination');
 for(const w of C.coordinationWindows||[]){assert.equal(w.status,'requires_coordination');for(const date of dates(w.start_date,w.end_date)){assert(reserved.has(date)&&cityReserved.has(date));assert(!sale.has(date));}}
-const report={date:'2026-12-20',allDays:365,datedEntries:D.events.length,yearEvents:D.year_events.length,
+const report={date:new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Moscow'}),allDays:365,datedEntries:D.events.length,yearEvents:D.year_events.length,
  businessWindows:C.planningWindows.length,availableForBusinessPlanningDays:sale.size,
  expoProgrammeAndTechnicalReserveDays:reserved.size,sharedCityProgrammeDays:cityReserved.size,
  actualExpoEntries:occupancy.size,directExpoConflicts:0,sharedCityAndExpoPreparationOverlap:resourceOverlap,coordinationRequired:C.coordinationWindows||[],unexplainedGaps:uncovered,
