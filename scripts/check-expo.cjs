@@ -3,8 +3,8 @@ const ctx={window:{}};for(const n of ['data.js','expert-data.js','planning-data.
 const app=fs.readFileSync('master-app.js','utf8');vm.runInNewContext(app.split('const WORKING=')[0],ctx);
 const D=JSON.parse(JSON.stringify(ctx.window.CALENDAR_DATA)),C=JSON.parse(fs.readFileSync('scripts/calendar-decisions.json'));
 function dates(a,b){const out=[];for(let d=new Date(a+'T12:00:00Z');d.toISOString().slice(0,10)<=b;d.setUTCDate(d.getUTCDate()+1))out.push(d.toISOString().slice(0,10));return out;}
-assert.deepEqual(C.annualExhibitionMonths,[4,11]);
-const seasons=[['exhibition-summer','2027-03-28','2027-04-27',31],['exhibition-winter','2027-11-01','2027-11-30',30]];
+assert.deepEqual(C.annualExhibitionMonths,[6,12]);
+const seasons=[['exhibition-summer','2027-06-05','2027-07-04',30],['exhibition-winter','2027-12-01','2027-12-17',17]];
 for(const [id,a,b,count]of seasons){
  const y=D.year_events.find(e=>e.id===id),events=D.events.filter(e=>e.parent_id===id).sort((a,b)=>a.date.localeCompare(b.date));
  assert.equal(y.start_date,a);assert.equal(y.end_date,b);assert.equal(events.length,count);
@@ -13,7 +13,7 @@ for(const [id,a,b,count]of seasons){
  assert.deepEqual([...y.event_ids].sort(),events.map(e=>e.id).sort());
  assert.equal(D.display_periods[id].start,a);assert.equal(D.display_periods[id].end,b);
 }
-assert(!D.events.some(e=>e.parent_id?.startsWith('exhibition-')&&e.date>='2027-05-01'&&e.date<='2027-10-31'));
+assert(!D.events.some(e=>e.parent_id?.startsWith('exhibition-')&&!((e.date>='2027-06-05'&&e.date<='2027-07-04')||(e.date>='2027-12-01'&&e.date<='2027-12-17'))));
 const design=D.year_events.find(e=>e.id==='design-taste');assert.equal(design.start_date,'2027-03-06');assert.equal(design.end_date,'2027-03-07');
 for(const id of design.event_ids){const e=D.events.find(e=>e.id===id);assert(['2027-03-06','2027-03-07'].includes(e.date));assert(e.starts_at.startsWith(e.date));}
 const occupancy=new Map();
@@ -31,11 +31,11 @@ const uncovered=dates('2027-01-01','2027-12-31').filter(d=>!sale.has(d)&&!reserv
 const byId=new Map(D.events.map(e=>[e.id,e]));for(const y of D.year_events)for(const id of y.event_ids)assert(byId.has(id),y.id+': missing child '+id);
 for(const e of D.events){assert(e.date.startsWith('2027-'));if(e.starts_at)assert(e.starts_at.startsWith(e.date),e.id+': timestamp drift');}
 const snapshot='../expo-20261129/before/data.js';
-if(fs.existsSync(snapshot)){const before={window:{}};vm.runInNewContext(fs.readFileSync(snapshot,'utf8'),before);const oldIds=new Set(before.window.CALENDAR_DATA.events.map(e=>e.id));assert([...oldIds].every(id=>byId.has(id)),'Existing stable event lost');}
+if(fs.existsSync(snapshot)){const before={window:{}};vm.runInNewContext(fs.readFileSync(snapshot,'utf8'),before);const oldIds=new Set(before.window.CALENDAR_DATA.events.map(e=>e.id));assert([...oldIds].every(id=>byId.has(id)||C.removedEventIds.includes(id)),'Existing stable event lost');}
 const resourceOverlap=[...cityReserved].filter(d=>reserved.has(d)).sort();
 const documentedOverlap=new Set((C.coordinationWindows||[]).flatMap(w=>dates(w.start_date,w.end_date)));assert.deepEqual([...documentedOverlap].sort(),resourceOverlap,'Every shared-team overlap must be explicitly flagged for coordination');
 for(const w of C.coordinationWindows||[]){assert.equal(w.status,'requires_coordination');for(const date of dates(w.start_date,w.end_date)){assert(reserved.has(date)&&cityReserved.has(date));assert(!sale.has(date));}}
-const report={date:'2026-12-18',allDays:365,datedEntries:D.events.length,yearEvents:D.year_events.length,
+const report={date:'2026-12-20',allDays:365,datedEntries:D.events.length,yearEvents:D.year_events.length,
  businessWindows:C.planningWindows.length,availableForBusinessPlanningDays:sale.size,
  expoProgrammeAndTechnicalReserveDays:reserved.size,sharedCityProgrammeDays:cityReserved.size,
  actualExpoEntries:occupancy.size,directExpoConflicts:0,sharedCityAndExpoPreparationOverlap:resourceOverlap,coordinationRequired:C.coordinationWindows||[],unexplainedGaps:uncovered,

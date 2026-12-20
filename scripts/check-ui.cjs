@@ -3,7 +3,7 @@ const ctx={window:{}};vm.createContext(ctx);for(const n of ['data.js','expert-da
 const els=new Map(),el=s=>{if(!els.has(s))els.set(s,{innerHTML:'',content:ctx.window.CALENDAR_DATA.contentRevision,value:'',hidden:false,classList:{toggle(){}},addEventListener(){},setAttribute(){},focus(){},showModal(){},close(){}});return els.get(s)};
 Object.assign(ctx,{document:{querySelector:el,querySelectorAll:()=>[],addEventListener(){}},location:{hash:'#load'},history:{replaceState(){}},localStorage:{getItem(){},setItem(){throw Error('Unexpected scenario write')}},Intl,URL,Blob});ctx.window.addEventListener=()=>{};ctx.window.scrollTo=()=>{};
 vm.runInContext(fs.readFileSync('master-app.js','utf8'),ctx);const run=s=>vm.runInContext(s,ctx),A=ctx.window.WINE27_MASTER;
-assert.equal(A.allEvents.length,1242);assert.equal(A.source.year_events.length,59);assert.equal(A.allYears.length,73);assert.equal(A.expert.events.length,15);assert(!A.allEvents.some(e=>e.supplemental));
+assert.equal(A.allEvents.length,1207);assert.equal(A.source.year_events.length,57);assert.equal(A.allYears.length,71);assert.equal(A.expert.events.length,15);assert(!A.allEvents.some(e=>e.supplemental));
 assert(!el('#filters').innerHTML.includes('data-filter="expert"'));assert(el('#filters').innerHTML.includes('data-filter="business"'));
 const source=JSON.stringify(A.source);for(const bad of ['Шум','Дикий барин','Город читает','Серебряный анчоус','Леонид Агутин','Владимир Пресняков','Пётр Налич','Найк Борзов','Сергей Сироткин','Антон Беляев','сальса','румба'])assert(!source.includes(bad),bad);
 assert(!A.allEvents.some(e=>e.kind==='dance'&&e.venue==='Ротонда'));assert.equal(A.allEvents.filter(e=>e.venue==='Ротонда'&&e.categories.includes('music')).length,52);
@@ -17,10 +17,10 @@ const cheese=A.allYears.find(e=>e.id==='cheese');assert.equal(cheese.start_date,
 const byId=new Map(A.allEvents.map(e=>[e.id,e]));assert.equal(byId.size,A.allEvents.length);for(const y of A.source.year_events)for(const id of y.event_ids)assert(byId.has(id),y.id+': '+id);
 for(const id of cheese.event_ids){const e=byId.get(id);assert(e.date.startsWith('2027-04-'));assert(!e.description.includes('HURMA'));}
 for(const id of A.allYears.find(e=>e.id==='masters').event_ids)assert(['Экспо','Ресторан «Керман-кебаб»'].includes(byId.get(id).venue));
-assert.equal(A.source.display_periods['exhibition-summer'].end,'2027-04-27');assert.equal(A.source.display_periods['exhibition-winter'].end,'2027-11-30');
-for(const [id,count] of [['exhibition-summer',31],['exhibition-winter',30]]){const es=A.allEvents.filter(e=>e.parent_id===id);assert.equal(es.length,count);assert(es.every(e=>e.date_status==='planned'&&A.tone(e)==='brand'&&e.booking_status==='not_confirmed'));assert.equal(A.tone(A.allYears.find(e=>e.id===id)),'brand');}
+assert.equal(A.source.display_periods['exhibition-summer'].end,'2027-07-04');assert.equal(A.source.display_periods['exhibition-winter'].end,'2027-12-17');
+for(const [id,count] of [['exhibition-summer',30],['exhibition-winter',17]]){const es=A.allEvents.filter(e=>e.parent_id===id);assert.equal(es.length,count);assert(es.every(e=>e.date_status==='planned'&&A.tone(e)==='brand'&&e.booking_status==='not_confirmed'));assert.equal(A.tone(A.allYears.find(e=>e.id===id)),'brand');}
 assert(A.allEvents.filter(e=>e.date==='2027-06-14').every(e=>!e.title.includes('День России')));for(const id of ['w27-1203-0454','w27-1204-0458'])assert(byId.has(id),'Keep independent restaurant music');
-assert.equal(A.planningWindows.length,14);assert.equal(A.planningWindows.map(e=>e.start_date.slice(5,7)).join(),'01,02,02,03,03,03,05,06,06,07,08,09,10,12');
+assert.equal(A.planningWindows.length,14);assert.equal(A.planningWindows.map(e=>e.start_date.slice(5,7)).join(),'01,02,02,03,03,03,04,05,07,08,09,10,10,11');
 for(const e of A.planningWindows){assert.equal(A.tone(e),'business');assert(e.description.includes('не подтверждённая бронь'));run(`openYear(${JSON.stringify(e.id)})`);assert(el('#detailContent').innerHTML.includes('согласуются'));}
 for(const e of A.allEvents.filter(A.isBusiness)){assert.equal(e.venue,'Экспо');assert.equal(e.expo_confirmation,'required');}
 run('applyCalendarDecisions(D)');assert.equal(JSON.stringify(A.source),source,'Overlay is idempotent');run("state.filters=['expert','business'];renderFilters()");assert.equal(run('state.filters.join()'),'business');run("state.filters=[];state.query=''");
@@ -32,7 +32,7 @@ run("state.filters=['business'];setView('month',2)");assert(el('#dailyAgenda').i
 for(const n of ['index.html','work/index.html']){const html=fs.readFileSync(n,'utf8');for(const m of html.matchAll(/(?:href|src|data-ui-runtime|data-ui-css|data-calendar-bundle)="\/?(calendar\/[^"]+)"/g))assert(fs.existsSync(m[1]));}
 assert.equal(JSON.parse(fs.readFileSync('site-version.json')).version,JSON.parse(fs.readFileSync('work/site-version.json')).version);
 assert.equal(crypto.createHash('sha256').update(fs.readFileSync('work/payload.json')).digest('hex'),'a5b26cf61d73929573319664794b23b08a49e571ccfe4fef032c32e7584bc967');
-console.log('PASS: 1242 dated entries, 59 year events + 14 provisional Expo windows, all 365 days; 34 cabaret shows, 52 Rotunda music slots, 2 Cinematica shows, 21 gold brands; April/November exhibition cycle and selected programme changes; filters/search and unchanged encrypted archive.');
+console.log('PASS: 1207 dated entries, 57 year events + 14 provisional Expo windows, all 365 days; 34 cabaret shows, 52 Rotunda music slots, 2 Cinematica shows, 21 gold brands; June/December exhibition cycle and selected programme changes; filters/search and unchanged encrypted archive.');
 
 for(const name of ['index.html','work/index.html']){const h=fs.readFileSync(name,'utf8');assert(h.includes('/calendar-bootstrap.js?v='));assert(h.includes('data-calendar-bundle='));}
 
@@ -50,9 +50,9 @@ for(let day=11;day<=17;day++){
  assert(!A.planningWindows.some(w=>w.start_date<=date&&w.end_date>=date));
 }
 assert.equal(A.planningWindows.find(e=>e.id==='expo-business-window-10').end_date,'2027-10-10');
-assert(!A.planningWindows.some(e=>e.id==='expo-business-window-10-after-lavry'));
+assert.equal(A.planningWindows.find(e=>e.id==='expo-business-window-10-after-lavry').start_date,'2027-10-18');
 for(let day=4;day<=10;day++)assert(!A.eventsOn('2027-10-'+String(day).padStart(2,'0')).some(e=>e.parent_id==='lavry'));
-assert.equal(A.allYears.find(e=>e.id==='wineforum').start_date,'2027-10-21');
+assert.equal(A.allYears.find(e=>e.id==='wineforum').start_date,'2027-10-01');
 
 const maslenitsa=A.allYears.find(e=>e.id==='maslenitsa'),maslenitsaWeek=A.allYears.find(e=>e.id==='maslenitsa-week');
 assert.equal(maslenitsa.start_date,'2027-03-14');assert(!A.isBranded(maslenitsa));assert.notEqual(A.tone(maslenitsa),'brand');assert.equal(maslenitsaWeek.start_date,'2027-03-08');assert.equal(maslenitsaWeek.end_date,'2027-03-14');assert(!A.isBranded(maslenitsaWeek));
@@ -66,7 +66,7 @@ assert(A.source.year_events.every(y=>y.date_status!=='preliminary'));
 assert(A.allEvents.every(e=>e.date_status!=='preliminary'));
 const rose=A.allYears.find(e=>e.id==='rose');assert.equal(rose.title,'Розовый уикенд');assert(rose.event_ids.every(k=>byId.get(k).title.includes('Розовый уикенд')));
 const cin=byId.get('w27-checked-0213-0034');assert.equal(cin.date,'2027-02-14');assert.equal(cin.start_time,'20:00');assert.equal(cin.starts_at,'2027-02-14T20:00:00+03:00');assert.equal(A.allYears.find(e=>e.id==='cinematica-winter').start_date,cin.date);assert(!A.eventsOn('2027-02-13').some(e=>e.id===cin.id));
-assert.equal(select(['brand']).filter(k=>byId.get(k).parent_id?.startsWith('exhibition-')).length,61);
+assert.equal(select(['brand']).filter(k=>byId.get(k).parent_id?.startsWith('exhibition-')).length,47);
 assert(!select(['brand']).some(k=>k.startsWith('maslenitsa-')));
 
 // The public programme and the owner's calendar share stable venue and programme IDs.
@@ -81,3 +81,14 @@ assert(!select(['brand']).some(k=>k.startsWith('maslenitsa-')));
  assert(!/амбасс?адор[аеу]?»/i.test(JSON.stringify(data)));
  assert(data.events.filter(e=>['ambassador','rooftop'].includes(e.venue_id)).every(e=>e.venue.includes('«Клуб 45»')&&A.unitsFor(e).includes('fb')));
 }
+
+// 20 December. The public week and professional forum run consecutively.
+for (const [id,start,end,n] of [['wineforum','10-01','10-03',3],['award','10-03','10-03',2],['wineweek','10-04','10-10',7],['lavry','10-11','10-17',7],['white-sail','06-26','06-27',3]]) {
+ const y=A.allYears.find(e=>e.id===id);
+ assert.equal(y.start_date,'2027-'+start);assert.equal(y.end_date,'2027-'+end);assert.equal(y.event_ids.length,n);
+ for(const eid of y.event_ids){const e=byId.get(eid);assert(e.date>=y.start_date&&e.date<=y.end_date);assert(e.year_event_ids.includes(id));assert.equal(e.parent_id,id)}
+}
+assert.deepEqual([...A.allEvents.filter(x=>x.date.startsWith('2027-01')).map(x=>x.date)].sort(),['2027-01-01','2027-01-07']);
+assert(!A.isBusiness(A.allYears.find(e=>e.id==='wineweek')));
+assert(!/весенн(яя|ей|юю) выставк|осенн(яя|ей|юю) выставк|в рамках Винной недели|Cosmoscow/i.test(source));
+for(const row of A.allEvents.filter(e=>/главные имена Винной недели/i.test(e.title)))assert(row.date>='2027-10-04'&&row.date<='2027-10-10');
